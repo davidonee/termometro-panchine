@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-30T18:02+01:00",
+ "aggiornato": "2026-11-30T19:01+01:00",
  "allenatori": [
   {
    "squadra": "Padova",
@@ -9,8 +9,8 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
-     0.07
+     "2026-11-20T19:01",
+     0.06
     ],
     [
      "2026-11-21T08:02",
@@ -129,7 +129,7 @@
      100.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      100.0
     ]
    ],
@@ -224,7 +224,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -344,7 +344,7 @@
      100.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      100.0
     ]
    ],
@@ -429,7 +429,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -549,12 +549,12 @@
      10.25
     ],
     [
-     "2026-11-30T18:02",
-     9.65
+     "2026-11-30T19:01",
+     9.45
     ]
    ],
-   "p": 9.65,
-   "variazione": 9.65,
+   "p": 9.45,
+   "variazione": 9.45,
    "ufficiale": false,
    "prossima": "2026-12-04 20:30",
    "prossima_avversario": "Sampdoria",
@@ -602,20 +602,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 23.5,
+    "natale": 23.33,
     "natale_int": [
-     19.02,
-     24.4
+     18.84,
+     24.23
     ],
-    "pasqua": 58.35,
+    "pasqua": 58.26,
     "pasqua_int": [
-     53.84,
-     61.38
+     53.74,
+     61.29
     ],
-    "fine": 63.41,
+    "fine": 63.32,
     "fine_int": [
-     59.34,
-     66.99
+     59.25,
+     66.92
     ]
    },
    "motivi": [
@@ -641,8 +641,8 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
-     0.16
+     "2026-11-20T19:01",
+     0.15
     ],
     [
      "2026-11-21T08:02",
@@ -761,12 +761,12 @@
      10.09
     ],
     [
-     "2026-11-30T18:02",
-     9.56
+     "2026-11-30T19:01",
+     9.39
     ]
    ],
-   "p": 9.56,
-   "variazione": -4.26,
+   "p": 9.39,
+   "variazione": -4.43,
    "ufficiale": false,
    "prossima": "2026-12-07 20:45",
    "prossima_avversario": "Cagliari",
@@ -849,20 +849,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 28.76,
+    "natale": 28.62,
     "natale_int": [
-     24.57,
-     33.46
+     24.42,
+     33.33
     ],
-    "pasqua": 45.31,
+    "pasqua": 45.21,
     "pasqua_int": [
-     39.14,
-     51.79
+     39.03,
+     51.69
     ],
-    "fine": 49.96,
+    "fine": 49.87,
     "fine_int": [
-     43.66,
-     57.11
+     43.55,
+     57.03
     ]
    },
    "motivi": [
@@ -1044,12 +1044,12 @@
      9.9
     ],
     [
-     "2026-11-30T18:01",
-     9.17
+     "2026-11-30T19:01",
+     8.98
     ]
    ],
-   "p": 9.17,
-   "variazione": 9.17,
+   "p": 8.98,
+   "variazione": 8.98,
    "ufficiale": false,
    "prossima": "2026-12-05 15:30",
    "prossima_avversario": "Freiburg",
@@ -1146,20 +1146,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 27.68,
+    "natale": 27.53,
     "natale_int": [
-     24.33,
-     32.83
+     24.18,
+     32.69
     ],
-    "pasqua": 47.38,
+    "pasqua": 47.27,
     "pasqua_int": [
-     40.98,
-     52.88
+     40.86,
+     52.79
     ],
-    "fine": 49.91,
+    "fine": 49.81,
     "fine_int": [
-     43.06,
-     55.96
+     42.94,
+     55.87
     ]
    }
   },
@@ -1171,7 +1171,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -1291,12 +1291,12 @@
      8.76
     ],
     [
-     "2026-11-30T18:02",
-     7.74
+     "2026-11-30T19:01",
+     7.4
     ]
    ],
-   "p": 7.74,
-   "variazione": -7.96,
+   "p": 7.4,
+   "variazione": -8.31,
    "ufficiale": false,
    "prossima": "2026-12-06 17:15",
    "prossima_avversario": "Palermo",
@@ -1364,20 +1364,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 34.62,
+    "natale": 34.38,
     "natale_int": [
-     27.12,
-     37.8
+     26.85,
+     37.57
     ],
-    "pasqua": 62.44,
+    "pasqua": 62.3,
     "pasqua_int": [
-     55.73,
-     65.46
+     55.56,
+     65.33
     ],
-    "fine": 66.54,
+    "fine": 66.42,
     "fine_int": [
-     60.5,
-     69.33
+     60.35,
+     69.22
     ]
    },
    "motivi": [
@@ -1559,12 +1559,12 @@
      6.3
     ],
     [
-     "2026-11-30T18:01",
-     5.34
+     "2026-11-30T19:01",
+     5.1
     ]
    ],
-   "p": 5.34,
-   "variazione": -18.88,
+   "p": 5.1,
+   "variazione": -18.75,
    "ufficiale": false,
    "prossima": "2026-12-06 15:30",
    "prossima_avversario": "Dortmund",
@@ -1641,20 +1641,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 34.18,
+    "natale": 34.01,
     "natale_int": [
-     28.19,
-     40.48
+     28.0,
+     40.32
     ],
-    "pasqua": 66.27,
+    "pasqua": 66.18,
     "pasqua_int": [
-     58.66,
-     73.2
+     58.56,
+     73.13
     ],
-    "fine": 71.57,
+    "fine": 71.49,
     "fine_int": [
-     64.9,
-     77.72
+     64.81,
+     77.67
     ]
    }
   },
@@ -1666,7 +1666,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -1786,12 +1786,12 @@
      5.15
     ],
     [
-     "2026-11-30T18:02",
-     4.85
+     "2026-11-30T19:01",
+     4.75
     ]
    ],
-   "p": 4.85,
-   "variazione": -1.8,
+   "p": 4.76,
+   "variazione": -1.89,
    "ufficiale": false,
    "prossima": "2026-12-06 15:00",
    "prossima_avversario": "Avellino",
@@ -1839,20 +1839,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 13.0,
+    "natale": 12.91,
     "natale_int": [
-     11.54,
-     14.43
+     11.45,
+     14.34
     ],
-    "pasqua": 50.73,
+    "pasqua": 50.68,
     "pasqua_int": [
-     47.5,
-     53.33
+     47.44,
+     53.28
     ],
-    "fine": 58.56,
+    "fine": 58.52,
     "fine_int": [
-     55.95,
-     61.91
+     55.9,
+     61.87
     ]
    },
    "motivi": [
@@ -1862,6 +1862,248 @@
     },
     {
      "t": "Ultima partita andata male",
+     "d": "su"
+    }
+   ]
+  },
+  {
+   "squadra": "Juventus",
+   "campionato": "Serie A",
+   "allenatore": "Luciano Spalletti",
+   "interim": 0,
+   "debutto_atteso": false,
+   "serie": [
+    [
+     "2026-11-20T19:01",
+     0.1
+    ],
+    [
+     "2026-11-21T08:02",
+     0.06
+    ],
+    [
+     "2026-11-21T15:01",
+     0.03
+    ],
+    [
+     "2026-11-21T21:01",
+     0.01
+    ],
+    [
+     "2026-11-22T08:03",
+     0.0
+    ],
+    [
+     "2026-11-22T15:03",
+     0.29
+    ],
+    [
+     "2026-11-22T21:03",
+     0.28
+    ],
+    [
+     "2026-11-23T08:04",
+     0.24
+    ],
+    [
+     "2026-11-23T15:01",
+     0.21
+    ],
+    [
+     "2026-11-23T21:01",
+     0.18
+    ],
+    [
+     "2026-11-24T08:03",
+     0.13
+    ],
+    [
+     "2026-11-24T15:02",
+     0.1
+    ],
+    [
+     "2026-11-24T21:34",
+     0.06
+    ],
+    [
+     "2026-11-25T08:03",
+     0.04
+    ],
+    [
+     "2026-11-25T15:04",
+     0.03
+    ],
+    [
+     "2026-11-25T22:03",
+     0.02
+    ],
+    [
+     "2026-11-26T08:04",
+     0.01
+    ],
+    [
+     "2026-11-26T15:01",
+     0.01
+    ],
+    [
+     "2026-11-26T21:01",
+     0.02
+    ],
+    [
+     "2026-11-27T08:03",
+     0.02
+    ],
+    [
+     "2026-11-27T15:01",
+     0.01
+    ],
+    [
+     "2026-11-27T21:01",
+     0.01
+    ],
+    [
+     "2026-11-28T08:03",
+     0.01
+    ],
+    [
+     "2026-11-28T15:01",
+     0.0
+    ],
+    [
+     "2026-11-28T21:01",
+     0.0
+    ],
+    [
+     "2026-11-29T08:04",
+     0.0
+    ],
+    [
+     "2026-11-29T14:40",
+     0.0
+    ],
+    [
+     "2026-11-29T21:01",
+     0.0
+    ],
+    [
+     "2026-11-30T08:04",
+     4.76
+    ],
+    [
+     "2026-11-30T15:02",
+     3.96
+    ],
+    [
+     "2026-11-30T19:01",
+     3.62
+    ]
+   ],
+   "p": 3.62,
+   "variazione": 4.02,
+   "ufficiale": false,
+   "prossima": "2026-12-03 21:00",
+   "prossima_avversario": "Sassuolo",
+   "prossima_casa": true,
+   "eventi": [
+    {
+     "data": "2026-10-18",
+     "causa": "Sconfitta: Juventus–Lazio 0-3",
+     "p": 12.6
+    },
+    {
+     "data": "2026-10-25",
+     "causa": "Vittoria: Lecce–Juventus 0-2",
+     "p": 1.2
+    },
+    {
+     "data": "2026-10-28",
+     "causa": "Sconfitta: Genoa–Juventus 2-0",
+     "p": 13.4
+    },
+    {
+     "data": "2026-10-28",
+     "causa": "Panchina in discussione",
+     "p": 15.4
+    },
+    {
+     "data": "2026-10-29",
+     "causa": "Notizie sul sostituto",
+     "p": 17.3
+    },
+    {
+     "data": "2026-10-29",
+     "causa": "Segnali dalla società",
+     "p": 24.0
+    },
+    {
+     "data": "2026-10-30",
+     "causa": "Ultimatum: decisiva la prossima partita",
+     "p": 16.5
+    },
+    {
+     "data": "2026-10-31",
+     "causa": "Fiducia dalla società",
+     "p": 1.2
+    },
+    {
+     "data": "2026-11-01",
+     "causa": "Vittoria: Juventus–Napoli 2-0 (chiusi ultimatum e fiducia)",
+     "p": 1.2
+    },
+    {
+     "data": "2026-11-08",
+     "causa": "Pareggio: Fiorentina–Juventus 2-2",
+     "p": 9.9
+    },
+    {
+     "data": "2026-11-22",
+     "causa": "Vittoria: Juventus–Venezia 4-0",
+     "p": 0.3
+    },
+    {
+     "data": "2026-11-26",
+     "causa": "Vittoria in Europa League: Juventus–Omonia 4-1",
+     "p": 0.0
+    },
+    {
+     "data": "2026-11-29",
+     "causa": "Sconfitta: Como–Juventus 3-0",
+     "p": 5.3
+    }
+   ],
+   "campionato_p": 4.02,
+   "campionato_prossima": "2026-12-06 18:00",
+   "campionato_avversario": "Udinese",
+   "campionato_casa": true,
+   "prossima_competizione": "Coppa Italia",
+   "orizzonti": {
+    "natale": 14.56,
+    "natale_int": [
+     13.01,
+     17.3
+    ],
+    "pasqua": 42.48,
+    "pasqua_int": [
+     36.97,
+     48.61
+    ],
+    "fine": 50.32,
+    "fine_int": [
+     44.4,
+     57.27
+    ]
+   },
+   "motivi": [
+    {
+     "t": "Classifica sotto le attese",
+     "d": "su"
+    },
+    {
+     "t": "Ultima partita andata male",
+     "d": "su"
+    },
+    {
+     "t": "Periodo negativo",
      "d": "su"
     }
    ]
@@ -2030,12 +2272,12 @@
      4.17
     ],
     [
-     "2026-11-30T18:01",
-     3.73
+     "2026-11-30T19:01",
+     3.62
     ]
    ],
-   "p": 3.73,
-   "variazione": 3.73,
+   "p": 3.62,
+   "variazione": -1.99,
    "ufficiale": false,
    "prossima": "2026-12-02 20:30",
    "prossima_avversario": "Chelsea",
@@ -2067,264 +2309,22 @@
     }
    ],
    "orizzonti": {
-    "natale": 15.4,
+    "natale": 15.3,
     "natale_int": [
-     12.85,
-     17.32
+     12.75,
+     17.23
     ],
-    "pasqua": 42.23,
+    "pasqua": 42.17,
     "pasqua_int": [
-     37.87,
-     46.98
+     37.8,
+     46.92
     ],
-    "fine": 51.16,
+    "fine": 51.1,
     "fine_int": [
-     48.34,
-     55.66
+     48.28,
+     55.61
     ]
    }
-  },
-  {
-   "squadra": "Juventus",
-   "campionato": "Serie A",
-   "allenatore": "Luciano Spalletti",
-   "interim": 0,
-   "debutto_atteso": false,
-   "serie": [
-    [
-     "2026-11-20T18:01",
-     0.1
-    ],
-    [
-     "2026-11-21T08:02",
-     0.06
-    ],
-    [
-     "2026-11-21T15:01",
-     0.03
-    ],
-    [
-     "2026-11-21T21:01",
-     0.01
-    ],
-    [
-     "2026-11-22T08:03",
-     0.0
-    ],
-    [
-     "2026-11-22T15:03",
-     0.29
-    ],
-    [
-     "2026-11-22T21:03",
-     0.28
-    ],
-    [
-     "2026-11-23T08:04",
-     0.24
-    ],
-    [
-     "2026-11-23T15:01",
-     0.21
-    ],
-    [
-     "2026-11-23T21:01",
-     0.18
-    ],
-    [
-     "2026-11-24T08:03",
-     0.13
-    ],
-    [
-     "2026-11-24T15:02",
-     0.1
-    ],
-    [
-     "2026-11-24T21:34",
-     0.06
-    ],
-    [
-     "2026-11-25T08:03",
-     0.04
-    ],
-    [
-     "2026-11-25T15:04",
-     0.03
-    ],
-    [
-     "2026-11-25T22:03",
-     0.02
-    ],
-    [
-     "2026-11-26T08:04",
-     0.01
-    ],
-    [
-     "2026-11-26T15:01",
-     0.01
-    ],
-    [
-     "2026-11-26T21:01",
-     0.02
-    ],
-    [
-     "2026-11-27T08:03",
-     0.02
-    ],
-    [
-     "2026-11-27T15:01",
-     0.01
-    ],
-    [
-     "2026-11-27T21:01",
-     0.01
-    ],
-    [
-     "2026-11-28T08:03",
-     0.01
-    ],
-    [
-     "2026-11-28T15:01",
-     0.0
-    ],
-    [
-     "2026-11-28T21:01",
-     0.0
-    ],
-    [
-     "2026-11-29T08:04",
-     0.0
-    ],
-    [
-     "2026-11-29T14:40",
-     0.0
-    ],
-    [
-     "2026-11-29T21:01",
-     0.0
-    ],
-    [
-     "2026-11-30T08:04",
-     4.76
-    ],
-    [
-     "2026-11-30T15:02",
-     3.96
-    ],
-    [
-     "2026-11-30T18:02",
-     3.71
-    ]
-   ],
-   "p": 3.71,
-   "variazione": 4.1,
-   "ufficiale": false,
-   "prossima": "2026-12-03 21:00",
-   "prossima_avversario": "Sassuolo",
-   "prossima_casa": true,
-   "eventi": [
-    {
-     "data": "2026-10-18",
-     "causa": "Sconfitta: Juventus–Lazio 0-3",
-     "p": 12.6
-    },
-    {
-     "data": "2026-10-25",
-     "causa": "Vittoria: Lecce–Juventus 0-2",
-     "p": 1.2
-    },
-    {
-     "data": "2026-10-28",
-     "causa": "Sconfitta: Genoa–Juventus 2-0",
-     "p": 13.4
-    },
-    {
-     "data": "2026-10-28",
-     "causa": "Panchina in discussione",
-     "p": 15.4
-    },
-    {
-     "data": "2026-10-29",
-     "causa": "Notizie sul sostituto",
-     "p": 17.3
-    },
-    {
-     "data": "2026-10-29",
-     "causa": "Segnali dalla società",
-     "p": 24.0
-    },
-    {
-     "data": "2026-10-30",
-     "causa": "Ultimatum: decisiva la prossima partita",
-     "p": 16.5
-    },
-    {
-     "data": "2026-10-31",
-     "causa": "Fiducia dalla società",
-     "p": 1.2
-    },
-    {
-     "data": "2026-11-01",
-     "causa": "Vittoria: Juventus–Napoli 2-0 (chiusi ultimatum e fiducia)",
-     "p": 1.2
-    },
-    {
-     "data": "2026-11-08",
-     "causa": "Pareggio: Fiorentina–Juventus 2-2",
-     "p": 9.9
-    },
-    {
-     "data": "2026-11-22",
-     "causa": "Vittoria: Juventus–Venezia 4-0",
-     "p": 0.3
-    },
-    {
-     "data": "2026-11-26",
-     "causa": "Vittoria in Europa League: Juventus–Omonia 4-1",
-     "p": 0.0
-    },
-    {
-     "data": "2026-11-29",
-     "causa": "Sconfitta: Como–Juventus 3-0",
-     "p": 5.3
-    }
-   ],
-   "campionato_p": 4.1,
-   "campionato_prossima": "2026-12-06 18:00",
-   "campionato_avversario": "Udinese",
-   "campionato_casa": true,
-   "prossima_competizione": "Coppa Italia",
-   "orizzonti": {
-    "natale": 14.63,
-    "natale_int": [
-     13.09,
-     17.37
-    ],
-    "pasqua": 42.53,
-    "pasqua_int": [
-     37.03,
-     48.66
-    ],
-    "fine": 50.36,
-    "fine_int": [
-     44.45,
-     57.31
-    ]
-   },
-   "motivi": [
-    {
-     "t": "Classifica sotto le attese",
-     "d": "su"
-    },
-    {
-     "t": "Ultima partita andata male",
-     "d": "su"
-    },
-    {
-     "t": "Periodo negativo",
-     "d": "su"
-    }
-   ]
   },
   {
    "squadra": "Virtus Entella",
@@ -2334,8 +2334,8 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
-     0.14
+     "2026-11-20T19:01",
+     0.12
     ],
     [
      "2026-11-21T08:02",
@@ -2454,12 +2454,12 @@
      3.58
     ],
     [
-     "2026-11-30T18:02",
-     3.14
+     "2026-11-30T19:01",
+     3.0
     ]
    ],
-   "p": 3.14,
-   "variazione": -14.12,
+   "p": 3.0,
+   "variazione": -14.27,
    "ufficiale": false,
    "prossima": "2026-12-06 19:30",
    "prossima_avversario": "Empoli",
@@ -2502,20 +2502,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 21.21,
+    "natale": 21.09,
     "natale_int": [
-     17.1,
-     25.94
+     16.97,
+     25.83
     ],
-    "pasqua": 66.49,
+    "pasqua": 66.44,
     "pasqua_int": [
-     58.8,
-     73.82
+     58.74,
+     73.78
     ],
-    "fine": 72.87,
+    "fine": 72.82,
     "fine_int": [
-     66.17,
-     79.83
+     66.11,
+     79.8
     ]
    },
    "motivi": [
@@ -2541,8 +2541,8 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
-     0.02
+     "2026-11-20T19:01",
+     0.01
     ],
     [
      "2026-11-21T08:02",
@@ -2661,12 +2661,12 @@
      1.54
     ],
     [
-     "2026-11-30T18:02",
-     1.44
+     "2026-11-30T19:01",
+     1.41
     ]
    ],
-   "p": 1.44,
-   "variazione": -0.66,
+   "p": 1.41,
+   "variazione": -0.69,
    "ufficiale": false,
    "prossima": "2026-12-05 20:45",
    "prossima_avversario": "Lecce",
@@ -2754,20 +2754,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 10.59,
+    "natale": 10.56,
     "natale_int": [
-     8.34,
-     13.61
+     8.31,
+     13.58
     ],
-    "pasqua": 39.58,
+    "pasqua": 39.56,
     "pasqua_int": [
-     33.95,
-     47.49
+     33.93,
+     47.47
     ],
-    "fine": 47.6,
+    "fine": 47.58,
     "fine_int": [
-     41.62,
-     56.6
+     41.6,
+     56.59
     ]
    },
    "motivi": [
@@ -2789,7 +2789,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.12
     ],
     [
@@ -2909,12 +2909,12 @@
      1.5
     ],
     [
-     "2026-11-30T18:02",
-     1.41
+     "2026-11-30T19:01",
+     1.38
     ]
    ],
-   "p": 1.41,
-   "variazione": 1.41,
+   "p": 1.38,
+   "variazione": 1.38,
    "ufficiale": false,
    "prossima": "2026-12-05 15:00",
    "prossima_avversario": "Como",
@@ -2952,20 +2952,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 4.4,
+    "natale": 4.37,
     "natale_int": [
-     3.76,
-     5.62
+     3.73,
+     5.59
     ],
-    "pasqua": 23.82,
+    "pasqua": 23.79,
     "pasqua_int": [
-     21.1,
-     26.0
+     21.08,
+     25.98
     ],
-    "fine": 32.04,
+    "fine": 32.02,
     "fine_int": [
-     28.66,
-     35.24
+     28.64,
+     35.22
     ]
    },
    "motivi": [
@@ -3143,12 +3143,12 @@
      1.41
     ],
     [
-     "2026-11-30T18:01",
-     1.05
+     "2026-11-30T19:01",
+     0.96
     ]
    ],
-   "p": 1.05,
-   "variazione": 1.05,
+   "p": 0.96,
+   "variazione": 0.96,
    "ufficiale": false,
    "prossima": "2026-12-02 21:15",
    "prossima_avversario": "Newcastle",
@@ -3185,20 +3185,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 12.59,
+    "natale": 12.51,
     "natale_int": [
-     9.79,
-     14.67
+     9.7,
+     14.6
     ],
-    "pasqua": 37.03,
+    "pasqua": 36.97,
     "pasqua_int": [
-     31.89,
-     40.27
+     31.83,
+     40.21
     ],
-    "fine": 42.98,
+    "fine": 42.93,
     "fine_int": [
-     38.3,
-     46.2
+     38.24,
+     46.16
     ]
    }
   },
@@ -3366,12 +3366,12 @@
      1.11
     ],
     [
-     "2026-11-30T18:01",
-     0.99
+     "2026-11-30T19:01",
+     0.96
     ]
    ],
-   "p": 0.99,
-   "variazione": 0.99,
+   "p": 0.96,
+   "variazione": -0.56,
    "ufficiale": false,
    "prossima": "2026-12-02 21:15",
    "prossima_avversario": "Bournemouth",
@@ -3458,20 +3458,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 11.14,
+    "natale": 11.11,
     "natale_int": [
-     8.3,
-     13.72
+     8.28,
+     13.7
     ],
-    "pasqua": 20.24,
+    "pasqua": 20.21,
     "pasqua_int": [
-     15.11,
-     24.58
+     15.08,
+     24.56
     ],
-    "fine": 22.49,
+    "fine": 22.47,
     "fine_int": [
-     17.01,
-     27.67
+     16.99,
+     27.65
     ]
    }
   },
@@ -3639,12 +3639,12 @@
      1.06
     ],
     [
-     "2026-11-30T18:01",
-     0.95
+     "2026-11-30T19:01",
+     0.92
     ]
    ],
-   "p": 0.95,
-   "variazione": 0.95,
+   "p": 0.92,
+   "variazione": -0.5,
    "ufficiale": false,
    "prossima": "2026-12-02 20:30",
    "prossima_avversario": "Liverpool",
@@ -3751,20 +3751,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 13.64,
+    "natale": 13.62,
     "natale_int": [
-     11.91,
-     16.41
+     11.89,
+     16.38
     ],
-    "pasqua": 35.1,
+    "pasqua": 35.09,
     "pasqua_int": [
-     31.66,
-     39.84
+     31.64,
+     39.82
     ],
-    "fine": 40.53,
+    "fine": 40.51,
     "fine_int": [
-     36.12,
-     44.96
+     36.1,
+     44.94
     ]
    }
   },
@@ -3932,12 +3932,12 @@
      1.05
     ],
     [
-     "2026-11-30T18:01",
-     0.93
+     "2026-11-30T19:01",
+     0.9
     ]
    ],
-   "p": 0.93,
-   "variazione": 0.93,
+   "p": 0.9,
+   "variazione": 0.9,
    "ufficiale": false,
    "prossima": "2026-12-02 20:30",
    "prossima_avversario": "Leeds",
@@ -4049,20 +4049,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 5.66,
+    "natale": 5.63,
     "natale_int": [
-     4.08,
-     6.55
+     4.05,
+     6.53
     ],
-    "pasqua": 13.96,
+    "pasqua": 13.93,
     "pasqua_int": [
-     10.75,
-     16.41
+     10.73,
+     16.38
     ],
-    "fine": 15.83,
+    "fine": 15.81,
     "fine_int": [
-     12.1,
-     18.51
+     12.08,
+     18.48
     ]
    }
   },
@@ -4230,12 +4230,12 @@
      0.97
     ],
     [
-     "2026-11-30T18:01",
-     0.82
+     "2026-11-30T19:01",
+     0.78
     ]
    ],
-   "p": 0.82,
-   "variazione": -2.25,
+   "p": 0.78,
+   "variazione": -2.1,
    "ufficiale": false,
    "prossima": "2026-12-02 20:30",
    "prossima_avversario": "Crystal Palace",
@@ -4327,20 +4327,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 29.6,
+    "natale": 29.57,
     "natale_int": [
-     23.66,
-     33.88
+     23.63,
+     33.86
     ],
-    "pasqua": 62.43,
+    "pasqua": 62.41,
     "pasqua_int": [
-     55.62,
-     67.1
+     55.6,
+     67.09
     ],
-    "fine": 70.49,
+    "fine": 70.48,
     "fine_int": [
-     64.66,
-     75.04
+     64.65,
+     75.03
     ]
    }
   },
@@ -4352,7 +4352,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -4472,12 +4472,12 @@
      0.92
     ],
     [
-     "2026-11-30T18:02",
-     0.81
+     "2026-11-30T19:01",
+     0.77
     ]
    ],
-   "p": 0.81,
-   "variazione": -4.0,
+   "p": 0.77,
+   "variazione": -4.04,
    "ufficiale": false,
    "prossima": "2026-12-06 12:30",
    "prossima_avversario": "Genoa",
@@ -4515,20 +4515,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 9.63,
+    "natale": 9.6,
     "natale_int": [
-     7.18,
-     11.96
+     7.14,
+     11.92
     ],
-    "pasqua": 29.84,
+    "pasqua": 29.81,
     "pasqua_int": [
-     27.33,
-     33.33
+     27.3,
+     33.3
     ],
-    "fine": 38.27,
+    "fine": 38.24,
     "fine_int": [
-     35.83,
-     42.09
+     35.8,
+     42.06
     ]
    },
    "motivi": [
@@ -4554,7 +4554,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -4674,12 +4674,12 @@
      0.88
     ],
     [
-     "2026-11-30T18:02",
-     0.76
+     "2026-11-30T19:01",
+     0.72
     ]
    ],
-   "p": 0.76,
-   "variazione": -0.85,
+   "p": 0.72,
+   "variazione": -0.89,
    "ufficiale": false,
    "prossima": "2026-12-05 19:30",
    "prossima_avversario": "Juve Stabia",
@@ -4722,20 +4722,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 3.51,
+    "natale": 3.47,
     "natale_int": [
-     2.36,
-     4.97
+     2.32,
+     4.94
     ],
-    "pasqua": 11.03,
+    "pasqua": 11.0,
     "pasqua_int": [
-     6.76,
-     15.45
+     6.72,
+     15.42
     ],
-    "fine": 12.27,
+    "fine": 12.24,
     "fine_int": [
-     7.76,
-     17.19
+     7.73,
+     17.15
     ]
    },
    "motivi": [
@@ -4917,12 +4917,12 @@
      0.8
     ],
     [
-     "2026-11-30T18:01",
-     0.67
+     "2026-11-30T19:01",
+     0.64
     ]
    ],
-   "p": 0.67,
-   "variazione": -3.19,
+   "p": 0.64,
+   "variazione": -3.15,
    "ufficiale": false,
    "prossima": "2026-12-06 17:30",
    "prossima_avversario": "Stuttgart",
@@ -4999,20 +4999,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 6.52,
+    "natale": 6.49,
     "natale_int": [
-     4.95,
-     8.12
+     4.92,
+     8.09
     ],
-    "pasqua": 20.47,
+    "pasqua": 20.45,
     "pasqua_int": [
-     17.71,
-     23.07
+     17.68,
+     23.04
     ],
-    "fine": 24.35,
+    "fine": 24.33,
     "fine_int": [
-     22.05,
-     27.36
+     22.02,
+     27.33
     ]
    }
   },
@@ -5024,7 +5024,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -5144,12 +5144,12 @@
      0.61
     ],
     [
-     "2026-11-30T18:02",
-     0.58
+     "2026-11-30T19:01",
+     0.57
     ]
    ],
-   "p": 0.58,
-   "variazione": -0.42,
+   "p": 0.57,
+   "variazione": -0.43,
    "ufficiale": false,
    "prossima": "2026-12-07 18:30",
    "prossima_avversario": "Sassuolo",
@@ -5192,19 +5192,19 @@
     }
    ],
    "orizzonti": {
-    "natale": 3.89,
+    "natale": 3.88,
     "natale_int": [
-     3.14,
-     4.81
+     3.13,
+     4.8
     ],
     "pasqua": 24.83,
     "pasqua_int": [
-     22.76,
+     22.75,
      28.13
     ],
-    "fine": 32.78,
+    "fine": 32.77,
     "fine_int": [
-     30.04,
+     30.03,
      36.09
     ]
    },
@@ -5231,7 +5231,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -5351,12 +5351,12 @@
      0.59
     ],
     [
-     "2026-11-30T18:02",
-     0.55
+     "2026-11-30T19:01",
+     0.54
     ]
    ],
-   "p": 0.55,
-   "variazione": -0.25,
+   "p": 0.54,
+   "variazione": -0.26,
    "ufficiale": false,
    "prossima": "2026-12-03 21:00",
    "prossima_avversario": "Juventus",
@@ -5378,26 +5378,26 @@
      "p": 0.8
     }
    ],
-   "campionato_p": 0.64,
+   "campionato_p": 0.63,
    "campionato_prossima": "2026-12-07 18:30",
    "campionato_avversario": "Venezia",
    "campionato_casa": false,
    "prossima_competizione": "Coppa Italia",
    "orizzonti": {
-    "natale": 4.35,
+    "natale": 4.33,
     "natale_int": [
-     3.29,
-     5.33
+     3.28,
+     5.32
     ],
-    "pasqua": 25.92,
+    "pasqua": 25.91,
     "pasqua_int": [
-     22.07,
-     32.15
+     22.06,
+     32.14
     ],
-    "fine": 37.39,
+    "fine": 37.38,
     "fine_int": [
-     32.51,
-     45.32
+     32.5,
+     45.31
     ]
    },
    "motivi": [
@@ -5423,7 +5423,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -5543,12 +5543,12 @@
      0.59
     ],
     [
-     "2026-11-30T18:02",
-     0.55
+     "2026-11-30T19:01",
+     0.53
     ]
    ],
-   "p": 0.55,
-   "variazione": 0.67,
+   "p": 0.53,
+   "variazione": 0.66,
    "ufficiale": false,
    "prossima": "2026-12-02 21:00",
    "prossima_avversario": "Como",
@@ -5600,25 +5600,25 @@
      "p": 0.8
     }
    ],
-   "campionato_p": 0.67,
+   "campionato_p": 0.66,
    "campionato_prossima": "2026-12-06 15:00",
    "campionato_avversario": "Catanzaro",
    "campionato_casa": true,
    "prossima_competizione": "Coppa Italia",
    "orizzonti": {
-    "natale": 13.92,
+    "natale": 13.91,
     "natale_int": [
-     10.2,
-     17.27
+     10.19,
+     17.26
     ],
-    "pasqua": 65.75,
+    "pasqua": 65.74,
     "pasqua_int": [
      57.31,
      71.89
     ],
     "fine": 72.6,
     "fine_int": [
-     64.96,
+     64.95,
      78.7
     ]
    },
@@ -5645,7 +5645,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.02
     ],
     [
@@ -5765,12 +5765,12 @@
      0.57
     ],
     [
-     "2026-11-30T18:02",
-     0.5
+     "2026-11-30T19:01",
+     0.47
     ]
    ],
-   "p": 0.5,
-   "variazione": -2.62,
+   "p": 0.47,
+   "variazione": -2.65,
    "ufficiale": false,
    "prossima": "2026-12-06 20:45",
    "prossima_avversario": "Milan",
@@ -5818,19 +5818,19 @@
     }
    ],
    "orizzonti": {
-    "natale": 10.82,
+    "natale": 10.8,
     "natale_int": [
-     8.94,
-     14.79
+     8.92,
+     14.77
     ],
-    "pasqua": 50.64,
+    "pasqua": 50.63,
     "pasqua_int": [
-     43.82,
-     60.48
+     43.81,
+     60.47
     ],
-    "fine": 64.85,
+    "fine": 64.84,
     "fine_int": [
-     58.38,
+     58.37,
      75.06
     ]
    },
@@ -6013,12 +6013,12 @@
      0.68
     ],
     [
-     "2026-11-30T18:01",
-     0.49
+     "2026-11-30T19:01",
+     0.44
     ]
    ],
-   "p": 0.49,
-   "variazione": -1.14,
+   "p": 0.44,
+   "variazione": -1.15,
    "ufficiale": false,
    "prossima": "2026-12-01 18:00",
    "prossima_avversario": "Dynamo Dresden",
@@ -6119,26 +6119,26 @@
      "d": "giu"
     }
    ],
-   "campionato_p": 0.99,
+   "campionato_p": 0.94,
    "campionato_prossima": "2026-12-06 17:30",
    "campionato_avversario": "Elversberg",
    "campionato_casa": false,
    "prossima_competizione": "DFB-Pokal",
    "orizzonti": {
-    "natale": 12.78,
+    "natale": 12.74,
     "natale_int": [
-     10.13,
-     15.6
+     10.09,
+     15.56
     ],
-    "pasqua": 49.26,
+    "pasqua": 49.24,
     "pasqua_int": [
-     44.37,
-     55.7
+     44.34,
+     55.68
     ],
-    "fine": 54.76,
+    "fine": 54.74,
     "fine_int": [
-     50.02,
-     61.16
+     50.0,
+     61.14
     ]
    }
   },
@@ -6306,12 +6306,12 @@
      0.53
     ],
     [
-     "2026-11-30T18:01",
-     0.44
+     "2026-11-30T19:01",
+     0.42
     ]
    ],
-   "p": 0.44,
-   "variazione": -2.24,
+   "p": 0.42,
+   "variazione": -2.21,
    "ufficiale": false,
    "prossima": "2026-12-05 15:30",
    "prossima_avversario": "RB Leipzig",
@@ -6388,20 +6388,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 14.32,
+    "natale": 14.3,
     "natale_int": [
-     9.61,
-     20.36
+     9.59,
+     20.34
     ],
-    "pasqua": 39.44,
+    "pasqua": 39.42,
     "pasqua_int": [
-     29.9,
-     51.01
+     29.88,
+     51.0
     ],
-    "fine": 44.86,
+    "fine": 44.84,
     "fine_int": [
-     34.11,
-     56.49
+     34.1,
+     56.48
     ]
    }
   },
@@ -6569,11 +6569,11 @@
      0.33
     ],
     [
-     "2026-11-30T18:01",
-     0.3
+     "2026-11-30T19:01",
+     0.29
     ]
    ],
-   "p": 0.3,
+   "p": 0.29,
    "variazione": 0.37,
    "ufficiale": false,
    "prossima": "2026-12-02 20:45",
@@ -6681,20 +6681,20 @@
    "campionato_casa": false,
    "prossima_competizione": "DFB-Pokal",
    "orizzonti": {
-    "natale": 4.24,
+    "natale": 4.23,
     "natale_int": [
-     3.6,
+     3.59,
      5.13
     ],
-    "pasqua": 15.63,
+    "pasqua": 15.62,
     "pasqua_int": [
      13.22,
-     17.8
+     17.79
     ],
-    "fine": 17.82,
+    "fine": 17.81,
     "fine_int": [
      15.19,
-     20.28
+     20.27
     ]
    }
   },
@@ -6862,12 +6862,12 @@
      0.29
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.26
     ]
    ],
    "p": 0.26,
-   "variazione": 0.26,
+   "variazione": -0.1,
    "ufficiale": false,
    "prossima": "2026-12-03 21:00",
    "prossima_avversario": "Tottenham",
@@ -6954,15 +6954,15 @@
     }
    ],
    "orizzonti": {
-    "natale": 9.04,
+    "natale": 9.03,
     "natale_int": [
      6.67,
      11.27
     ],
-    "pasqua": 30.34,
+    "pasqua": 30.33,
     "pasqua_int": [
      27.49,
-     35.24
+     35.23
     ],
     "fine": 36.44,
     "fine_int": [
@@ -6979,7 +6979,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -7099,7 +7099,7 @@
      0.24
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.22
     ]
    ],
@@ -7155,17 +7155,17 @@
     "natale": 7.26,
     "natale_int": [
      6.35,
-     8.1
+     8.09
     ],
     "pasqua": 47.91,
     "pasqua_int": [
-     42.46,
+     42.45,
      50.25
     ],
-    "fine": 55.95,
+    "fine": 55.94,
     "fine_int": [
      51.41,
-     59.64
+     59.63
     ]
    },
    "motivi": [
@@ -7191,7 +7191,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -7311,11 +7311,11 @@
      0.21
     ],
     [
-     "2026-11-30T18:02",
-     0.2
+     "2026-11-30T19:01",
+     0.19
     ]
    ],
-   "p": 0.2,
+   "p": 0.19,
    "variazione": -0.09,
    "ufficiale": false,
    "prossima": "2026-12-06 18:00",
@@ -7346,7 +7346,7 @@
    "orizzonti": {
     "natale": 3.15,
     "natale_int": [
-     2.3,
+     2.29,
      4.37
     ],
     "pasqua": 38.18,
@@ -7383,8 +7383,8 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
-     0.06
+     "2026-11-20T19:01",
+     0.05
     ],
     [
      "2026-11-21T08:02",
@@ -7503,7 +7503,7 @@
      0.16
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.15
     ]
    ],
@@ -7551,20 +7551,20 @@
     }
    ],
    "orizzonti": {
-    "natale": 1.99,
+    "natale": 1.98,
     "natale_int": [
-     1.51,
-     2.45
+     1.5,
+     2.44
     ],
     "pasqua": 21.15,
     "pasqua_int": [
      17.25,
-     26.19
+     26.18
     ],
     "fine": 25.87,
     "fine_int": [
      20.98,
-     32.26
+     32.25
     ]
    },
    "motivi": [
@@ -7746,12 +7746,12 @@
      0.15
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.14
     ]
    ],
    "p": 0.14,
-   "variazione": 0.17,
+   "variazione": 0.16,
    "ufficiale": false,
    "prossima": "2026-12-02 18:00",
    "prossima_avversario": "RB Leipzig",
@@ -7847,7 +7847,7 @@
      "d": "su"
     }
    ],
-   "campionato_p": 0.17,
+   "campionato_p": 0.16,
    "campionato_prossima": "2026-12-05 15:30",
    "campionato_avversario": "M'gladbach",
    "campionato_casa": true,
@@ -7855,13 +7855,13 @@
    "orizzonti": {
     "natale": 1.52,
     "natale_int": [
-     1.25,
-     1.82
+     1.24,
+     1.81
     ],
     "pasqua": 13.98,
     "pasqua_int": [
      12.51,
-     15.54
+     15.53
     ],
     "fine": 16.99,
     "fine_int": [
@@ -7914,7 +7914,7 @@
      0.13
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.12
     ]
    ],
@@ -7937,9 +7937,9 @@
     }
    ],
    "orizzonti": {
-    "natale": 1.51,
+    "natale": 1.5,
     "natale_int": [
-     0.95,
+     0.94,
      1.73
     ],
     "pasqua": 36.14,
@@ -8132,11 +8132,11 @@
      0.13
     ],
     [
-     "2026-11-30T18:01",
-     0.11
+     "2026-11-30T19:01",
+     0.1
     ]
    ],
-   "p": 0.11,
+   "p": 0.1,
    "variazione": -0.13,
    "ufficiale": false,
    "prossima": "2026-12-05 15:30",
@@ -8214,19 +8214,19 @@
     }
    ],
    "orizzonti": {
-    "natale": 2.42,
+    "natale": 2.41,
     "natale_int": [
-     2.06,
-     3.13
+     2.05,
+     3.12
     ],
-    "pasqua": 14.92,
+    "pasqua": 14.91,
     "pasqua_int": [
-     13.78,
-     17.55
+     13.77,
+     17.54
     ],
-    "fine": 17.65,
+    "fine": 17.64,
     "fine_int": [
-     16.11,
+     16.1,
      21.22
     ]
    }
@@ -8395,11 +8395,11 @@
      0.15
     ],
     [
-     "2026-11-30T18:01",
-     0.11
+     "2026-11-30T19:01",
+     0.1
     ]
    ],
-   "p": 0.11,
+   "p": 0.1,
    "variazione": -0.28,
    "ufficiale": false,
    "prossima": "2026-12-01 20:45",
@@ -8501,26 +8501,26 @@
      "d": "su"
     }
    ],
-   "campionato_p": 0.18,
+   "campionato_p": 0.17,
    "campionato_prossima": "2026-12-04 20:30",
    "campionato_avversario": "Paderborn",
    "campionato_casa": true,
    "prossima_competizione": "DFB-Pokal",
    "orizzonti": {
-    "natale": 3.47,
+    "natale": 3.46,
     "natale_int": [
-     2.27,
-     4.85
+     2.26,
+     4.84
     ],
-    "pasqua": 7.78,
+    "pasqua": 7.77,
     "pasqua_int": [
-     4.91,
+     4.9,
      10.0
     ],
-    "fine": 8.15,
+    "fine": 8.14,
     "fine_int": [
-     5.13,
-     10.44
+     5.12,
+     10.43
     ]
    }
   },
@@ -8688,12 +8688,12 @@
      0.09
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.08
     ]
    ],
    "p": 0.08,
-   "variazione": 0.1,
+   "variazione": 0.09,
    "ufficiale": false,
    "prossima": "2026-12-02 20:45",
    "prossima_avversario": "Bochum",
@@ -8774,7 +8774,7 @@
      "d": "giu"
     }
    ],
-   "campionato_p": 0.1,
+   "campionato_p": 0.09,
    "campionato_prossima": "2026-12-05 15:30",
    "campionato_avversario": "FC Koln",
    "campionato_casa": true,
@@ -8782,286 +8782,18 @@
    "orizzonti": {
     "natale": 1.12,
     "natale_int": [
-     0.99,
+     0.98,
      1.46
     ],
-    "pasqua": 12.43,
+    "pasqua": 12.42,
     "pasqua_int": [
-     9.95,
+     9.94,
      14.57
     ],
     "fine": 16.18,
     "fine_int": [
      13.17,
      18.48
-    ]
-   }
-  },
-  {
-   "squadra": "Ipswich",
-   "campionato": "Premier League",
-   "allenatore": "Gary O'Neil",
-   "interim": 0,
-   "debutto_atteso": false,
-   "serie": [
-    [
-     "2026-11-18T00:37",
-     0.08
-    ],
-    [
-     "2026-11-18T08:01",
-     0.08
-    ],
-    [
-     "2026-11-18T14:01",
-     0.07
-    ],
-    [
-     "2026-11-18T20:01",
-     0.06
-    ],
-    [
-     "2026-11-19T08:01",
-     0.05
-    ],
-    [
-     "2026-11-19T14:01",
-     0.04
-    ],
-    [
-     "2026-11-19T20:01",
-     0.03
-    ],
-    [
-     "2026-11-20T08:01",
-     0.02
-    ],
-    [
-     "2026-11-20T14:01",
-     0.01
-    ],
-    [
-     "2026-11-20T20:01",
-     0.01
-    ],
-    [
-     "2026-11-21T08:01",
-     0.0
-    ],
-    [
-     "2026-11-21T14:01",
-     0.0
-    ],
-    [
-     "2026-11-21T20:01",
-     3.13
-    ],
-    [
-     "2026-11-22T08:01",
-     2.72
-    ],
-    [
-     "2026-11-22T14:01",
-     2.44
-    ],
-    [
-     "2026-11-22T20:02",
-     2.16
-    ],
-    [
-     "2026-11-23T08:02",
-     1.55
-    ],
-    [
-     "2026-11-23T15:01",
-     1.18
-    ],
-    [
-     "2026-11-23T21:01",
-     0.82
-    ],
-    [
-     "2026-11-24T08:01",
-     0.23
-    ],
-    [
-     "2026-11-24T14:01",
-     0.2
-    ],
-    [
-     "2026-11-24T20:01",
-     0.17
-    ],
-    [
-     "2026-11-25T08:01",
-     0.12
-    ],
-    [
-     "2026-11-25T14:01",
-     0.1
-    ],
-    [
-     "2026-11-25T20:01",
-     0.09
-    ],
-    [
-     "2026-11-26T08:01",
-     0.06
-    ],
-    [
-     "2026-11-26T14:01",
-     0.05
-    ],
-    [
-     "2026-11-26T20:01",
-     0.04
-    ],
-    [
-     "2026-11-27T08:01",
-     0.02
-    ],
-    [
-     "2026-11-27T14:01",
-     0.01
-    ],
-    [
-     "2026-11-27T20:01",
-     0.01
-    ],
-    [
-     "2026-11-28T08:01",
-     0.0
-    ],
-    [
-     "2026-11-28T14:01",
-     0.0
-    ],
-    [
-     "2026-11-28T20:01",
-     0.0
-    ],
-    [
-     "2026-11-29T08:02",
-     0.41
-    ],
-    [
-     "2026-11-29T14:02",
-     0.0
-    ],
-    [
-     "2026-11-29T20:02",
-     0.3
-    ],
-    [
-     "2026-11-30T08:01",
-     0.17
-    ],
-    [
-     "2026-11-30T14:01",
-     0.11
-    ],
-    [
-     "2026-11-30T18:01",
-     0.07
-    ]
-   ],
-   "p": 0.07,
-   "variazione": 0.07,
-   "ufficiale": false,
-   "prossima": "2026-12-01 21:00",
-   "prossima_avversario": "Coventry",
-   "prossima_casa": false,
-   "eventi": [
-    {
-     "data": "2026-08-22",
-     "causa": "Vittoria: Ipswich–Sunderland 2-1",
-     "p": 0.2
-    },
-    {
-     "data": "2026-08-30",
-     "causa": "Sconfitta: Man United–Ipswich 5-2",
-     "p": 0.1
-    },
-    {
-     "data": "2026-09-04",
-     "causa": "Sconfitta: Ipswich–Liverpool 0-2",
-     "p": 0.2
-    },
-    {
-     "data": "2026-09-12",
-     "causa": "Vittoria: Crystal Palace–Ipswich 2-3",
-     "p": 0.0
-    },
-    {
-     "data": "2026-09-19",
-     "causa": "Sconfitta: Everton–Ipswich 1-0",
-     "p": 0.1
-    },
-    {
-     "data": "2026-10-10",
-     "causa": "Vittoria: Ipswich–Fulham 2-1",
-     "p": 0.0
-    },
-    {
-     "data": "2026-10-17",
-     "causa": "Sconfitta: Man City–Ipswich 3-2",
-     "p": 0.1
-    },
-    {
-     "data": "2026-10-23",
-     "causa": "Pareggio: Ipswich–Nott'm Forest 1-1",
-     "p": 0.2
-    },
-    {
-     "data": "2026-10-31",
-     "causa": "Pareggio: Hull–Ipswich 2-2",
-     "p": 0.3
-    },
-    {
-     "data": "2026-11-08",
-     "causa": "Sconfitta: Ipswich–Bournemouth 1-2",
-     "p": 0.9
-    },
-    {
-     "data": "2026-11-21",
-     "causa": "Sconfitta: Tottenham–Ipswich 2-0",
-     "p": 4.0
-    },
-    {
-     "data": "2026-11-28",
-     "causa": "Pareggio: Ipswich–Aston Villa 2-2",
-     "p": 0.5
-    }
-   ],
-   "motivi": [
-    {
-     "t": "Periodo negativo",
-     "d": "su"
-    },
-    {
-     "t": "Ultima partita andata male",
-     "d": "su"
-    },
-    {
-     "t": "Classifica in linea con le attese",
-     "d": "giu"
-    }
-   ],
-   "orizzonti": {
-    "natale": 4.92,
-    "natale_int": [
-     3.5,
-     6.17
-    ],
-    "pasqua": 21.67,
-    "pasqua_int": [
-     19.76,
-     24.26
-    ],
-    "fine": 27.88,
-    "fine_int": [
-     25.65,
-     31.03
     ]
    }
   },
@@ -9229,12 +8961,12 @@
      0.07
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.07
     ]
    ],
    "p": 0.07,
-   "variazione": 0.08,
+   "variazione": -0.04,
    "ufficiale": false,
    "prossima": "2026-12-02 18:00",
    "prossima_avversario": "Kaiserslautern",
@@ -9389,7 +9121,7 @@
      0.07
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.06
     ]
    ],
@@ -9412,7 +9144,7 @@
     }
    ],
    "orizzonti": {
-    "natale": 6.95,
+    "natale": 6.94,
     "natale_int": [
      4.74,
      7.69
@@ -9607,12 +9339,12 @@
      0.07
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.06
     ]
    ],
    "p": 0.06,
-   "variazione": -0.03,
+   "variazione": -0.04,
    "ufficiale": false,
    "prossima": "2026-12-02 21:15",
    "prossima_avversario": "Aston Villa",
@@ -9724,7 +9456,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -9844,12 +9576,12 @@
      0.06
     ],
     [
-     "2026-11-30T18:02",
-     0.05
+     "2026-11-30T19:01",
+     0.04
     ]
    ],
    "p": 0.05,
-   "variazione": -0.06,
+   "variazione": -0.07,
    "ufficiale": false,
    "prossima": "2026-12-05 15:00",
    "prossima_avversario": "Carrarese",
@@ -9897,7 +9629,7 @@
     }
    ],
    "orizzonti": {
-    "natale": 2.32,
+    "natale": 2.31,
     "natale_int": [
      1.67,
      2.7
@@ -9984,8 +9716,8 @@
      0.06
     ],
     [
-     "2026-11-30T18:02",
-     0.06
+     "2026-11-30T19:01",
+     0.05
     ]
    ],
    "p": 0.05,
@@ -10010,7 +9742,7 @@
     "natale": 8.08,
     "natale_int": [
      5.2,
-     10.08
+     10.07
     ],
     "pasqua": 58.03,
     "pasqua_int": [
@@ -10037,6 +9769,274 @@
      "d": "su"
     }
    ]
+  },
+  {
+   "squadra": "Ipswich",
+   "campionato": "Premier League",
+   "allenatore": "Gary O'Neil",
+   "interim": 0,
+   "debutto_atteso": false,
+   "serie": [
+    [
+     "2026-11-18T00:37",
+     0.08
+    ],
+    [
+     "2026-11-18T08:01",
+     0.08
+    ],
+    [
+     "2026-11-18T14:01",
+     0.07
+    ],
+    [
+     "2026-11-18T20:01",
+     0.06
+    ],
+    [
+     "2026-11-19T08:01",
+     0.05
+    ],
+    [
+     "2026-11-19T14:01",
+     0.04
+    ],
+    [
+     "2026-11-19T20:01",
+     0.03
+    ],
+    [
+     "2026-11-20T08:01",
+     0.02
+    ],
+    [
+     "2026-11-20T14:01",
+     0.01
+    ],
+    [
+     "2026-11-20T20:01",
+     0.01
+    ],
+    [
+     "2026-11-21T08:01",
+     0.0
+    ],
+    [
+     "2026-11-21T14:01",
+     0.0
+    ],
+    [
+     "2026-11-21T20:01",
+     3.13
+    ],
+    [
+     "2026-11-22T08:01",
+     2.72
+    ],
+    [
+     "2026-11-22T14:01",
+     2.44
+    ],
+    [
+     "2026-11-22T20:02",
+     2.16
+    ],
+    [
+     "2026-11-23T08:02",
+     1.55
+    ],
+    [
+     "2026-11-23T15:01",
+     1.18
+    ],
+    [
+     "2026-11-23T21:01",
+     0.82
+    ],
+    [
+     "2026-11-24T08:01",
+     0.23
+    ],
+    [
+     "2026-11-24T14:01",
+     0.2
+    ],
+    [
+     "2026-11-24T20:01",
+     0.17
+    ],
+    [
+     "2026-11-25T08:01",
+     0.12
+    ],
+    [
+     "2026-11-25T14:01",
+     0.1
+    ],
+    [
+     "2026-11-25T20:01",
+     0.09
+    ],
+    [
+     "2026-11-26T08:01",
+     0.06
+    ],
+    [
+     "2026-11-26T14:01",
+     0.05
+    ],
+    [
+     "2026-11-26T20:01",
+     0.04
+    ],
+    [
+     "2026-11-27T08:01",
+     0.02
+    ],
+    [
+     "2026-11-27T14:01",
+     0.01
+    ],
+    [
+     "2026-11-27T20:01",
+     0.01
+    ],
+    [
+     "2026-11-28T08:01",
+     0.0
+    ],
+    [
+     "2026-11-28T14:01",
+     0.0
+    ],
+    [
+     "2026-11-28T20:01",
+     0.0
+    ],
+    [
+     "2026-11-29T08:02",
+     0.41
+    ],
+    [
+     "2026-11-29T14:02",
+     0.0
+    ],
+    [
+     "2026-11-29T20:02",
+     0.3
+    ],
+    [
+     "2026-11-30T08:01",
+     0.17
+    ],
+    [
+     "2026-11-30T14:01",
+     0.11
+    ],
+    [
+     "2026-11-30T19:01",
+     0.05
+    ]
+   ],
+   "p": 0.05,
+   "variazione": 0.05,
+   "ufficiale": false,
+   "prossima": "2026-12-01 21:00",
+   "prossima_avversario": "Coventry",
+   "prossima_casa": false,
+   "eventi": [
+    {
+     "data": "2026-08-22",
+     "causa": "Vittoria: Ipswich–Sunderland 2-1",
+     "p": 0.2
+    },
+    {
+     "data": "2026-08-30",
+     "causa": "Sconfitta: Man United–Ipswich 5-2",
+     "p": 0.1
+    },
+    {
+     "data": "2026-09-04",
+     "causa": "Sconfitta: Ipswich–Liverpool 0-2",
+     "p": 0.2
+    },
+    {
+     "data": "2026-09-12",
+     "causa": "Vittoria: Crystal Palace–Ipswich 2-3",
+     "p": 0.0
+    },
+    {
+     "data": "2026-09-19",
+     "causa": "Sconfitta: Everton–Ipswich 1-0",
+     "p": 0.1
+    },
+    {
+     "data": "2026-10-10",
+     "causa": "Vittoria: Ipswich–Fulham 2-1",
+     "p": 0.0
+    },
+    {
+     "data": "2026-10-17",
+     "causa": "Sconfitta: Man City–Ipswich 3-2",
+     "p": 0.1
+    },
+    {
+     "data": "2026-10-23",
+     "causa": "Pareggio: Ipswich–Nott'm Forest 1-1",
+     "p": 0.2
+    },
+    {
+     "data": "2026-10-31",
+     "causa": "Pareggio: Hull–Ipswich 2-2",
+     "p": 0.3
+    },
+    {
+     "data": "2026-11-08",
+     "causa": "Sconfitta: Ipswich–Bournemouth 1-2",
+     "p": 0.9
+    },
+    {
+     "data": "2026-11-21",
+     "causa": "Sconfitta: Tottenham–Ipswich 2-0",
+     "p": 4.0
+    },
+    {
+     "data": "2026-11-28",
+     "causa": "Pareggio: Ipswich–Aston Villa 2-2",
+     "p": 0.5
+    }
+   ],
+   "motivi": [
+    {
+     "t": "Periodo negativo",
+     "d": "su"
+    },
+    {
+     "t": "Ultima partita andata male",
+     "d": "su"
+    },
+    {
+     "t": "Classifica in linea con le attese",
+     "d": "giu"
+    }
+   ],
+   "orizzonti": {
+    "natale": 4.91,
+    "natale_int": [
+     3.49,
+     6.16
+    ],
+    "pasqua": 21.66,
+    "pasqua_int": [
+     19.75,
+     24.25
+    ],
+    "fine": 27.87,
+    "fine_int": [
+     25.64,
+     31.02
+    ]
+   }
   },
   {
    "squadra": "Aston Villa",
@@ -10202,7 +10202,7 @@
      0.07
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.05
     ]
    ],
@@ -10319,10 +10319,10 @@
     }
    ],
    "orizzonti": {
-    "natale": 6.63,
+    "natale": 6.62,
     "natale_int": [
      5.32,
-     8.03
+     8.02
     ],
     "pasqua": 17.79,
     "pasqua_int": [
@@ -10332,7 +10332,7 @@
     "fine": 20.12,
     "fine_int": [
      16.81,
-     22.66
+     22.65
     ]
    }
   },
@@ -10344,8 +10344,8 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
-     0.02
+     "2026-11-20T19:01",
+     0.01
     ],
     [
      "2026-11-21T08:02",
@@ -10464,7 +10464,7 @@
      0.05
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.04
     ]
    ],
@@ -10556,7 +10556,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -10676,7 +10676,7 @@
      0.05
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.04
     ]
    ],
@@ -10731,10 +10731,10 @@
    "orizzonti": {
     "natale": 0.77,
     "natale_int": [
-     0.33,
-     1.66
+     0.32,
+     1.65
     ],
-    "pasqua": 4.82,
+    "pasqua": 4.81,
     "pasqua_int": [
      1.93,
      10.53
@@ -10742,7 +10742,7 @@
     "fine": 5.61,
     "fine_int": [
      2.29,
-     12.43
+     12.42
     ]
    },
    "motivi": [
@@ -10759,270 +10759,6 @@
      "d": "giu"
     }
    ]
-  },
-  {
-   "squadra": "Coventry",
-   "campionato": "Premier League",
-   "allenatore": "Frank Lampard",
-   "interim": 0,
-   "debutto_atteso": false,
-   "serie": [
-    [
-     "2026-11-18T00:37",
-     0.08
-    ],
-    [
-     "2026-11-18T08:01",
-     0.07
-    ],
-    [
-     "2026-11-18T14:01",
-     0.07
-    ],
-    [
-     "2026-11-18T20:01",
-     0.06
-    ],
-    [
-     "2026-11-19T08:01",
-     0.04
-    ],
-    [
-     "2026-11-19T14:01",
-     0.04
-    ],
-    [
-     "2026-11-19T20:01",
-     0.03
-    ],
-    [
-     "2026-11-20T08:01",
-     0.02
-    ],
-    [
-     "2026-11-20T14:01",
-     0.01
-    ],
-    [
-     "2026-11-20T20:01",
-     0.0
-    ],
-    [
-     "2026-11-21T08:01",
-     0.0
-    ],
-    [
-     "2026-11-21T14:01",
-     0.0
-    ],
-    [
-     "2026-11-21T20:01",
-     0.21
-    ],
-    [
-     "2026-11-22T08:01",
-     0.18
-    ],
-    [
-     "2026-11-22T14:01",
-     0.17
-    ],
-    [
-     "2026-11-22T20:02",
-     0.14
-    ],
-    [
-     "2026-11-23T08:02",
-     0.1
-    ],
-    [
-     "2026-11-23T15:01",
-     0.08
-    ],
-    [
-     "2026-11-23T21:01",
-     0.06
-    ],
-    [
-     "2026-11-24T08:01",
-     0.04
-    ],
-    [
-     "2026-11-24T14:01",
-     0.03
-    ],
-    [
-     "2026-11-24T20:01",
-     0.03
-    ],
-    [
-     "2026-11-25T08:01",
-     0.02
-    ],
-    [
-     "2026-11-25T14:01",
-     0.02
-    ],
-    [
-     "2026-11-25T20:01",
-     0.01
-    ],
-    [
-     "2026-11-26T08:01",
-     0.01
-    ],
-    [
-     "2026-11-26T14:01",
-     0.01
-    ],
-    [
-     "2026-11-26T20:01",
-     0.01
-    ],
-    [
-     "2026-11-27T08:01",
-     0.0
-    ],
-    [
-     "2026-11-27T14:01",
-     0.0
-    ],
-    [
-     "2026-11-27T20:01",
-     0.0
-    ],
-    [
-     "2026-11-28T08:01",
-     0.0
-    ],
-    [
-     "2026-11-28T14:01",
-     0.0
-    ],
-    [
-     "2026-11-28T20:01",
-     0.3
-    ],
-    [
-     "2026-11-29T08:02",
-     0.24
-    ],
-    [
-     "2026-11-29T14:02",
-     0.0
-    ],
-    [
-     "2026-11-29T20:02",
-     0.18
-    ],
-    [
-     "2026-11-30T08:01",
-     0.1
-    ],
-    [
-     "2026-11-30T14:01",
-     0.06
-    ],
-    [
-     "2026-11-30T18:01",
-     0.04
-    ]
-   ],
-   "p": 0.04,
-   "variazione": 0.04,
-   "ufficiale": false,
-   "prossima": "2026-12-01 21:00",
-   "prossima_avversario": "Ipswich",
-   "prossima_casa": true,
-   "eventi": [
-    {
-     "data": "2026-08-21",
-     "causa": "Sconfitta: Arsenal–Coventry 3-0",
-     "p": 0.2
-    },
-    {
-     "data": "2026-08-29",
-     "causa": "Sconfitta: Coventry–Hull 0-1",
-     "p": 0.8
-    },
-    {
-     "data": "2026-09-05",
-     "causa": "Sconfitta: Man City–Coventry 1-0",
-     "p": 0.5
-    },
-    {
-     "data": "2026-09-13",
-     "causa": "Sconfitta: Coventry–Brighton 0-5",
-     "p": 3.3
-    },
-    {
-     "data": "2026-09-19",
-     "causa": "Vittoria: Nott'm Forest–Coventry 0-1",
-     "p": 0.2
-    },
-    {
-     "data": "2026-10-12",
-     "causa": "Vittoria: Coventry–Newcastle 4-1",
-     "p": 0.1
-    },
-    {
-     "data": "2026-10-19",
-     "causa": "Sconfitta: Tottenham–Coventry 3-1",
-     "p": 0.2
-    },
-    {
-     "data": "2026-10-24",
-     "causa": "Sconfitta: Coventry–Fulham 0-1",
-     "p": 1.2
-    },
-    {
-     "data": "2026-10-31",
-     "causa": "Vittoria: Coventry–Sunderland 3-1",
-     "p": 0.0
-    },
-    {
-     "data": "2026-11-06",
-     "causa": "Sconfitta: Everton–Coventry 3-1",
-     "p": 0.9
-    },
-    {
-     "data": "2026-11-21",
-     "causa": "Vittoria: Coventry–Crystal Palace 3-2",
-     "p": 0.2
-    },
-    {
-     "data": "2026-11-28",
-     "causa": "Sconfitta: Leeds–Coventry 3-0",
-     "p": 0.3
-    }
-   ],
-   "motivi": [
-    {
-     "t": "Ultima partita andata male",
-     "d": "su"
-    },
-    {
-     "t": "Classifica in linea con le attese",
-     "d": "giu"
-    }
-   ],
-   "orizzonti": {
-    "natale": 3.44,
-    "natale_int": [
-     2.68,
-     4.45
-    ],
-    "pasqua": 26.52,
-    "pasqua_int": [
-     24.39,
-     29.01
-    ],
-    "fine": 35.18,
-    "fine_int": [
-     32.73,
-     39.03
-    ]
-   }
   },
   {
    "squadra": "M'gladbach",
@@ -11188,12 +10924,12 @@
      0.05
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.04
     ]
    ],
    "p": 0.04,
-   "variazione": -0.1,
+   "variazione": -0.09,
    "ufficiale": false,
    "prossima": "2026-12-01 20:45",
    "prossima_avversario": "Darmstadt",
@@ -11262,7 +10998,7 @@
     ],
     "pasqua": 46.75,
     "pasqua_int": [
-     42.29,
+     42.28,
      53.76
     ],
     "fine": 55.12,
@@ -11280,7 +11016,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.02
     ],
     [
@@ -11400,7 +11136,7 @@
      0.04
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.03
     ]
    ],
@@ -11453,10 +11189,10 @@
    "campionato_casa": true,
    "prossima_competizione": "Coppa Italia",
    "orizzonti": {
-    "natale": 2.22,
+    "natale": 2.21,
     "natale_int": [
-     1.88,
-     2.76
+     1.87,
+     2.75
     ],
     "pasqua": 10.76,
     "pasqua_int": [
@@ -11648,7 +11384,7 @@
      0.04
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.03
     ]
    ],
@@ -11737,7 +11473,7 @@
    "orizzonti": {
     "natale": 5.88,
     "natale_int": [
-     5.02,
+     5.01,
      8.34
     ],
     "pasqua": 31.43,
@@ -11748,7 +11484,271 @@
     "fine": 37.57,
     "fine_int": [
      35.11,
-     41.3
+     41.29
+    ]
+   }
+  },
+  {
+   "squadra": "Coventry",
+   "campionato": "Premier League",
+   "allenatore": "Frank Lampard",
+   "interim": 0,
+   "debutto_atteso": false,
+   "serie": [
+    [
+     "2026-11-18T00:37",
+     0.08
+    ],
+    [
+     "2026-11-18T08:01",
+     0.07
+    ],
+    [
+     "2026-11-18T14:01",
+     0.07
+    ],
+    [
+     "2026-11-18T20:01",
+     0.06
+    ],
+    [
+     "2026-11-19T08:01",
+     0.04
+    ],
+    [
+     "2026-11-19T14:01",
+     0.04
+    ],
+    [
+     "2026-11-19T20:01",
+     0.03
+    ],
+    [
+     "2026-11-20T08:01",
+     0.02
+    ],
+    [
+     "2026-11-20T14:01",
+     0.01
+    ],
+    [
+     "2026-11-20T20:01",
+     0.0
+    ],
+    [
+     "2026-11-21T08:01",
+     0.0
+    ],
+    [
+     "2026-11-21T14:01",
+     0.0
+    ],
+    [
+     "2026-11-21T20:01",
+     0.21
+    ],
+    [
+     "2026-11-22T08:01",
+     0.18
+    ],
+    [
+     "2026-11-22T14:01",
+     0.17
+    ],
+    [
+     "2026-11-22T20:02",
+     0.14
+    ],
+    [
+     "2026-11-23T08:02",
+     0.1
+    ],
+    [
+     "2026-11-23T15:01",
+     0.08
+    ],
+    [
+     "2026-11-23T21:01",
+     0.06
+    ],
+    [
+     "2026-11-24T08:01",
+     0.04
+    ],
+    [
+     "2026-11-24T14:01",
+     0.03
+    ],
+    [
+     "2026-11-24T20:01",
+     0.03
+    ],
+    [
+     "2026-11-25T08:01",
+     0.02
+    ],
+    [
+     "2026-11-25T14:01",
+     0.02
+    ],
+    [
+     "2026-11-25T20:01",
+     0.01
+    ],
+    [
+     "2026-11-26T08:01",
+     0.01
+    ],
+    [
+     "2026-11-26T14:01",
+     0.01
+    ],
+    [
+     "2026-11-26T20:01",
+     0.01
+    ],
+    [
+     "2026-11-27T08:01",
+     0.0
+    ],
+    [
+     "2026-11-27T14:01",
+     0.0
+    ],
+    [
+     "2026-11-27T20:01",
+     0.0
+    ],
+    [
+     "2026-11-28T08:01",
+     0.0
+    ],
+    [
+     "2026-11-28T14:01",
+     0.0
+    ],
+    [
+     "2026-11-28T20:01",
+     0.3
+    ],
+    [
+     "2026-11-29T08:02",
+     0.24
+    ],
+    [
+     "2026-11-29T14:02",
+     0.0
+    ],
+    [
+     "2026-11-29T20:02",
+     0.18
+    ],
+    [
+     "2026-11-30T08:01",
+     0.1
+    ],
+    [
+     "2026-11-30T14:01",
+     0.06
+    ],
+    [
+     "2026-11-30T19:01",
+     0.03
+    ]
+   ],
+   "p": 0.03,
+   "variazione": 0.03,
+   "ufficiale": false,
+   "prossima": "2026-12-01 21:00",
+   "prossima_avversario": "Ipswich",
+   "prossima_casa": true,
+   "eventi": [
+    {
+     "data": "2026-08-21",
+     "causa": "Sconfitta: Arsenal–Coventry 3-0",
+     "p": 0.2
+    },
+    {
+     "data": "2026-08-29",
+     "causa": "Sconfitta: Coventry–Hull 0-1",
+     "p": 0.8
+    },
+    {
+     "data": "2026-09-05",
+     "causa": "Sconfitta: Man City–Coventry 1-0",
+     "p": 0.5
+    },
+    {
+     "data": "2026-09-13",
+     "causa": "Sconfitta: Coventry–Brighton 0-5",
+     "p": 3.3
+    },
+    {
+     "data": "2026-09-19",
+     "causa": "Vittoria: Nott'm Forest–Coventry 0-1",
+     "p": 0.2
+    },
+    {
+     "data": "2026-10-12",
+     "causa": "Vittoria: Coventry–Newcastle 4-1",
+     "p": 0.1
+    },
+    {
+     "data": "2026-10-19",
+     "causa": "Sconfitta: Tottenham–Coventry 3-1",
+     "p": 0.2
+    },
+    {
+     "data": "2026-10-24",
+     "causa": "Sconfitta: Coventry–Fulham 0-1",
+     "p": 1.2
+    },
+    {
+     "data": "2026-10-31",
+     "causa": "Vittoria: Coventry–Sunderland 3-1",
+     "p": 0.0
+    },
+    {
+     "data": "2026-11-06",
+     "causa": "Sconfitta: Everton–Coventry 3-1",
+     "p": 0.9
+    },
+    {
+     "data": "2026-11-21",
+     "causa": "Vittoria: Coventry–Crystal Palace 3-2",
+     "p": 0.2
+    },
+    {
+     "data": "2026-11-28",
+     "causa": "Sconfitta: Leeds–Coventry 3-0",
+     "p": 0.3
+    }
+   ],
+   "motivi": [
+    {
+     "t": "Ultima partita andata male",
+     "d": "su"
+    },
+    {
+     "t": "Classifica in linea con le attese",
+     "d": "giu"
+    }
+   ],
+   "orizzonti": {
+    "natale": 3.43,
+    "natale_int": [
+     2.68,
+     4.45
+    ],
+    "pasqua": 26.51,
+    "pasqua_int": [
+     24.39,
+     29.0
+    ],
+    "fine": 35.18,
+    "fine_int": [
+     32.73,
+     39.03
     ]
    }
   },
@@ -11916,7 +11916,7 @@
      0.04
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.03
     ]
    ],
@@ -12038,14 +12038,14 @@
      1.55,
      2.6
     ],
-    "pasqua": 9.91,
+    "pasqua": 9.9,
     "pasqua_int": [
      8.31,
      12.82
     ],
     "fine": 12.46,
     "fine_int": [
-     10.4,
+     10.39,
      16.03
     ]
    }
@@ -12214,7 +12214,7 @@
      0.03
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.03
     ]
    ],
@@ -12512,7 +12512,7 @@
      0.05
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.03
     ]
    ],
@@ -12603,7 +12603,7 @@
     "natale": 3.28,
     "natale_int": [
      2.7,
-     4.05
+     4.04
     ],
     "pasqua": 31.55,
     "pasqua_int": [
@@ -12781,12 +12781,12 @@
      0.04
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.03
     ]
    ],
    "p": 0.03,
-   "variazione": 0.04,
+   "variazione": -0.02,
    "ufficiale": false,
    "prossima": "2026-12-02 18:00",
    "prossima_avversario": "Leverkusen",
@@ -12896,7 +12896,7 @@
     "natale": 1.79,
     "natale_int": [
      1.45,
-     2.11
+     2.1
     ],
     "pasqua": 14.7,
     "pasqua_int": [
@@ -12906,7 +12906,7 @@
     "fine": 17.54,
     "fine_int": [
      15.11,
-     19.11
+     19.1
     ]
    }
   },
@@ -12918,7 +12918,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -13038,7 +13038,7 @@
      0.02
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.02
     ]
    ],
@@ -13130,7 +13130,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -13250,7 +13250,7 @@
      0.02
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.02
     ]
    ],
@@ -13342,7 +13342,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -13462,7 +13462,7 @@
      0.02
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.02
     ]
    ],
@@ -13705,12 +13705,12 @@
      0.02
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.02
     ]
    ],
    "p": 0.02,
-   "variazione": 0.02,
+   "variazione": -0.01,
    "ufficiale": false,
    "prossima": "2026-12-02 21:15",
    "prossima_avversario": "Man United",
@@ -13974,12 +13974,12 @@
      0.03
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.02
     ]
    ],
    "p": 0.02,
-   "variazione": -0.03,
+   "variazione": -0.02,
    "ufficiale": false,
    "prossima": "2026-12-05 18:30",
    "prossima_avversario": "Ein Frankfurt",
@@ -14242,7 +14242,7 @@
      0.03
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.02
     ]
    ],
@@ -14328,7 +14328,7 @@
     "natale": 1.5,
     "natale_int": [
      1.16,
-     1.84
+     1.83
     ],
     "pasqua": 13.45,
     "pasqua_int": [
@@ -14337,217 +14337,10 @@
     ],
     "fine": 16.7,
     "fine_int": [
-     13.79,
-     17.98
+     13.78,
+     17.97
     ]
    }
-  },
-  {
-   "squadra": "Frosinone",
-   "campionato": "Serie A",
-   "allenatore": "Massimiliano Alvini",
-   "interim": 0,
-   "debutto_atteso": false,
-   "serie": [
-    [
-     "2026-11-20T18:01",
-     0.0
-    ],
-    [
-     "2026-11-21T08:02",
-     0.0
-    ],
-    [
-     "2026-11-21T15:01",
-     0.0
-    ],
-    [
-     "2026-11-21T21:01",
-     0.0
-    ],
-    [
-     "2026-11-22T08:03",
-     0.0
-    ],
-    [
-     "2026-11-22T15:03",
-     0.0
-    ],
-    [
-     "2026-11-22T21:03",
-     0.17
-    ],
-    [
-     "2026-11-23T08:04",
-     0.15
-    ],
-    [
-     "2026-11-23T15:01",
-     0.13
-    ],
-    [
-     "2026-11-23T21:01",
-     0.11
-    ],
-    [
-     "2026-11-24T08:03",
-     0.08
-    ],
-    [
-     "2026-11-24T15:02",
-     0.1
-    ],
-    [
-     "2026-11-24T21:34",
-     0.07
-    ],
-    [
-     "2026-11-25T08:03",
-     0.05
-    ],
-    [
-     "2026-11-25T15:04",
-     0.04
-    ],
-    [
-     "2026-11-25T22:03",
-     0.03
-    ],
-    [
-     "2026-11-26T08:04",
-     0.02
-    ],
-    [
-     "2026-11-26T15:01",
-     0.02
-    ],
-    [
-     "2026-11-26T21:01",
-     0.01
-    ],
-    [
-     "2026-11-27T08:03",
-     0.01
-    ],
-    [
-     "2026-11-27T15:01",
-     0.0
-    ],
-    [
-     "2026-11-27T21:01",
-     0.0
-    ],
-    [
-     "2026-11-28T08:03",
-     0.0
-    ],
-    [
-     "2026-11-28T15:01",
-     0.0
-    ],
-    [
-     "2026-11-28T21:01",
-     0.02
-    ],
-    [
-     "2026-11-29T08:04",
-     0.01
-    ],
-    [
-     "2026-11-29T14:40",
-     0.01
-    ],
-    [
-     "2026-11-29T21:01",
-     0.01
-    ],
-    [
-     "2026-11-30T08:04",
-     0.01
-    ],
-    [
-     "2026-11-30T15:02",
-     0.01
-    ],
-    [
-     "2026-11-30T18:02",
-     0.01
-    ]
-   ],
-   "p": 0.01,
-   "variazione": -0.01,
-   "ufficiale": false,
-   "prossima": "2026-12-05 18:00",
-   "prossima_avversario": "Inter",
-   "prossima_casa": true,
-   "eventi": [
-    {
-     "data": "2026-10-16",
-     "causa": "Vittoria: Frosinone–Sassuolo 4-2",
-     "p": 0.0
-    },
-    {
-     "data": "2026-10-25",
-     "causa": "Pareggio: Atalanta–Frosinone 4-4",
-     "p": 0.1
-    },
-    {
-     "data": "2026-10-29",
-     "causa": "Vittoria: Frosinone–Lecce 1-0",
-     "p": 0.0
-    },
-    {
-     "data": "2026-11-01",
-     "causa": "Vittoria: Frosinone–Torino 1-0",
-     "p": 0.0
-    },
-    {
-     "data": "2026-11-07",
-     "causa": "Sconfitta: Cagliari–Frosinone 1-0",
-     "p": 0.1
-    },
-    {
-     "data": "2026-11-22",
-     "causa": "Sconfitta: Milan–Frosinone 5-1",
-     "p": 0.3
-    },
-    {
-     "data": "2026-11-28",
-     "causa": "Vittoria: Frosinone–Parma 3-0",
-     "p": 0.0
-    }
-   ],
-   "orizzonti": {
-    "natale": 0.63,
-    "natale_int": [
-     0.34,
-     0.99
-    ],
-    "pasqua": 2.1,
-    "pasqua_int": [
-     1.16,
-     3.58
-    ],
-    "fine": 2.6,
-    "fine_int": [
-     1.45,
-     4.46
-    ]
-   },
-   "motivi": [
-    {
-     "t": "Classifica in linea con le attese",
-     "d": "giu"
-    },
-    {
-     "t": "Credito dalla scorsa stagione",
-     "d": "giu"
-    },
-    {
-     "t": "Ultima partita positiva",
-     "d": "giu"
-    }
-   ]
   },
   {
    "squadra": "Inter",
@@ -14557,7 +14350,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -14677,7 +14470,7 @@
      0.02
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.01
     ]
    ],
@@ -14743,7 +14536,7 @@
     "pasqua": 7.27,
     "pasqua_int": [
      5.65,
-     8.66
+     8.65
     ],
     "fine": 8.9,
     "fine_int": [
@@ -14774,7 +14567,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -14894,7 +14687,7 @@
      0.01
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.01
     ]
    ],
@@ -14977,279 +14770,6 @@
      "d": "giu"
     }
    ]
-  },
-  {
-   "squadra": "Brentford",
-   "campionato": "Premier League",
-   "allenatore": "Keith Andrews",
-   "interim": 0,
-   "debutto_atteso": false,
-   "serie": [
-    [
-     "2026-11-18T00:37",
-     0.27
-    ],
-    [
-     "2026-11-18T08:01",
-     0.26
-    ],
-    [
-     "2026-11-18T14:01",
-     0.24
-    ],
-    [
-     "2026-11-18T20:01",
-     0.23
-    ],
-    [
-     "2026-11-19T08:01",
-     0.2
-    ],
-    [
-     "2026-11-19T14:01",
-     0.19
-    ],
-    [
-     "2026-11-19T20:01",
-     0.18
-    ],
-    [
-     "2026-11-20T08:01",
-     0.15
-    ],
-    [
-     "2026-11-20T14:01",
-     0.13
-    ],
-    [
-     "2026-11-20T20:01",
-     0.12
-    ],
-    [
-     "2026-11-21T08:01",
-     0.09
-    ],
-    [
-     "2026-11-21T14:01",
-     0.08
-    ],
-    [
-     "2026-11-21T20:01",
-     0.06
-    ],
-    [
-     "2026-11-22T08:01",
-     0.04
-    ],
-    [
-     "2026-11-22T14:01",
-     0.02
-    ],
-    [
-     "2026-11-22T20:02",
-     0.01
-    ],
-    [
-     "2026-11-23T08:02",
-     0.0
-    ],
-    [
-     "2026-11-23T15:01",
-     0.0
-    ],
-    [
-     "2026-11-23T21:01",
-     0.0
-    ],
-    [
-     "2026-11-24T08:01",
-     0.25
-    ],
-    [
-     "2026-11-24T14:01",
-     0.22
-    ],
-    [
-     "2026-11-24T20:01",
-     0.19
-    ],
-    [
-     "2026-11-25T08:01",
-     0.13
-    ],
-    [
-     "2026-11-25T14:01",
-     0.1
-    ],
-    [
-     "2026-11-25T20:01",
-     0.07
-    ],
-    [
-     "2026-11-26T08:01",
-     0.04
-    ],
-    [
-     "2026-11-26T14:01",
-     0.03
-    ],
-    [
-     "2026-11-26T20:01",
-     0.02
-    ],
-    [
-     "2026-11-27T08:01",
-     0.01
-    ],
-    [
-     "2026-11-27T14:01",
-     0.01
-    ],
-    [
-     "2026-11-27T20:01",
-     0.0
-    ],
-    [
-     "2026-11-28T08:01",
-     0.0
-    ],
-    [
-     "2026-11-28T14:01",
-     0.0
-    ],
-    [
-     "2026-11-28T20:01",
-     0.02
-    ],
-    [
-     "2026-11-29T08:02",
-     0.02
-    ],
-    [
-     "2026-11-29T14:02",
-     0.0
-    ],
-    [
-     "2026-11-29T20:02",
-     0.01
-    ],
-    [
-     "2026-11-30T08:01",
-     0.01
-    ],
-    [
-     "2026-11-30T14:01",
-     0.01
-    ],
-    [
-     "2026-11-30T18:01",
-     0.01
-    ]
-   ],
-   "p": 0.01,
-   "variazione": 0.01,
-   "ufficiale": false,
-   "prossima": "2026-12-02 21:15",
-   "prossima_avversario": "Arsenal",
-   "prossima_casa": true,
-   "eventi": [
-    {
-     "data": "2026-08-22",
-     "causa": "Vittoria: Brentford–Tottenham 3-0",
-     "p": 0.1
-    },
-    {
-     "data": "2026-08-30",
-     "causa": "Pareggio: Leeds–Brentford 1-1",
-     "p": 0.2
-    },
-    {
-     "data": "2026-09-05",
-     "causa": "Pareggio: Brentford–Sunderland 1-1",
-     "p": 0.3
-    },
-    {
-     "data": "2026-09-12",
-     "causa": "Pareggio: Bournemouth–Brentford 2-2",
-     "p": 0.3
-    },
-    {
-     "data": "2026-09-18",
-     "causa": "Vittoria: Brentford–Chelsea 3-0",
-     "p": 0.1
-    },
-    {
-     "data": "2026-10-10",
-     "causa": "Pareggio: Aston Villa–Brentford 2-2",
-     "p": 0.3
-    },
-    {
-     "data": "2026-10-17",
-     "causa": "Sconfitta: Brentford–Liverpool 1-2",
-     "p": 0.6
-    },
-    {
-     "data": "2026-10-25",
-     "causa": "Pareggio: Hull–Brentford 1-1",
-     "p": 1.2
-    },
-    {
-     "data": "2026-10-28",
-     "causa": "KO in EFL Cup: Sunderland–Brentford 3-2",
-     "p": 0.1
-    },
-    {
-     "data": "2026-10-31",
-     "causa": "Vittoria: Brentford–Nott'm Forest 2-0",
-     "p": 0.2
-    },
-    {
-     "data": "2026-11-08",
-     "causa": "Sconfitta: Brighton–Brentford 2-0",
-     "p": 5.4
-    },
-    {
-     "data": "2026-11-23",
-     "causa": "Vittoria: Brentford–Everton 4-0",
-     "p": 0.3
-    },
-    {
-     "data": "2026-11-28",
-     "causa": "Vittoria: Man United–Brentford 0-4",
-     "p": 0.0
-    }
-   ],
-   "motivi": [
-    {
-     "t": "Buon periodo",
-     "d": "giu"
-    },
-    {
-     "t": "Ultima partita positiva",
-     "d": "giu"
-    },
-    {
-     "t": "Club paziente",
-     "d": "giu"
-    }
-   ],
-   "orizzonti": {
-    "natale": 2.59,
-    "natale_int": [
-     2.02,
-     3.29
-    ],
-    "pasqua": 22.44,
-    "pasqua_int": [
-     20.08,
-     27.06
-    ],
-    "fine": 28.44,
-    "fine_int": [
-     25.17,
-     34.3
-    ]
-   }
   },
   {
    "squadra": "Leeds",
@@ -15415,7 +14935,7 @@
      0.01
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.01
     ]
    ],
@@ -15683,12 +15203,12 @@
      0.01
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.01
     ]
    ],
    "p": 0.01,
-   "variazione": 0.01,
+   "variazione": -0.0,
    "ufficiale": false,
    "prossima": "2026-12-02 20:30",
    "prossima_avversario": "Nott'm Forest",
@@ -15951,12 +15471,12 @@
      0.01
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.01
     ]
    ],
    "p": 0.01,
-   "variazione": 0.01,
+   "variazione": -0.0,
    "ufficiale": false,
    "prossima": "2026-12-03 21:00",
    "prossima_avversario": "Fulham",
@@ -16045,7 +15565,7 @@
     ],
     "pasqua": 26.1,
     "pasqua_int": [
-     21.31,
+     21.3,
      31.81
     ],
     "fine": 31.07,
@@ -16219,7 +15739,7 @@
      0.02
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.01
     ]
    ],
@@ -16326,7 +15846,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.02
     ],
     [
@@ -16446,7 +15966,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -16516,6 +16036,213 @@
    ]
   },
   {
+   "squadra": "Frosinone",
+   "campionato": "Serie A",
+   "allenatore": "Massimiliano Alvini",
+   "interim": 0,
+   "debutto_atteso": false,
+   "serie": [
+    [
+     "2026-11-20T19:01",
+     0.0
+    ],
+    [
+     "2026-11-21T08:02",
+     0.0
+    ],
+    [
+     "2026-11-21T15:01",
+     0.0
+    ],
+    [
+     "2026-11-21T21:01",
+     0.0
+    ],
+    [
+     "2026-11-22T08:03",
+     0.0
+    ],
+    [
+     "2026-11-22T15:03",
+     0.0
+    ],
+    [
+     "2026-11-22T21:03",
+     0.17
+    ],
+    [
+     "2026-11-23T08:04",
+     0.15
+    ],
+    [
+     "2026-11-23T15:01",
+     0.13
+    ],
+    [
+     "2026-11-23T21:01",
+     0.11
+    ],
+    [
+     "2026-11-24T08:03",
+     0.08
+    ],
+    [
+     "2026-11-24T15:02",
+     0.1
+    ],
+    [
+     "2026-11-24T21:34",
+     0.07
+    ],
+    [
+     "2026-11-25T08:03",
+     0.05
+    ],
+    [
+     "2026-11-25T15:04",
+     0.04
+    ],
+    [
+     "2026-11-25T22:03",
+     0.03
+    ],
+    [
+     "2026-11-26T08:04",
+     0.02
+    ],
+    [
+     "2026-11-26T15:01",
+     0.02
+    ],
+    [
+     "2026-11-26T21:01",
+     0.01
+    ],
+    [
+     "2026-11-27T08:03",
+     0.01
+    ],
+    [
+     "2026-11-27T15:01",
+     0.0
+    ],
+    [
+     "2026-11-27T21:01",
+     0.0
+    ],
+    [
+     "2026-11-28T08:03",
+     0.0
+    ],
+    [
+     "2026-11-28T15:01",
+     0.0
+    ],
+    [
+     "2026-11-28T21:01",
+     0.02
+    ],
+    [
+     "2026-11-29T08:04",
+     0.01
+    ],
+    [
+     "2026-11-29T14:40",
+     0.01
+    ],
+    [
+     "2026-11-29T21:01",
+     0.01
+    ],
+    [
+     "2026-11-30T08:04",
+     0.01
+    ],
+    [
+     "2026-11-30T15:02",
+     0.01
+    ],
+    [
+     "2026-11-30T19:01",
+     0.01
+    ]
+   ],
+   "p": 0.0,
+   "variazione": -0.01,
+   "ufficiale": false,
+   "prossima": "2026-12-05 18:00",
+   "prossima_avversario": "Inter",
+   "prossima_casa": true,
+   "eventi": [
+    {
+     "data": "2026-10-16",
+     "causa": "Vittoria: Frosinone–Sassuolo 4-2",
+     "p": 0.0
+    },
+    {
+     "data": "2026-10-25",
+     "causa": "Pareggio: Atalanta–Frosinone 4-4",
+     "p": 0.1
+    },
+    {
+     "data": "2026-10-29",
+     "causa": "Vittoria: Frosinone–Lecce 1-0",
+     "p": 0.0
+    },
+    {
+     "data": "2026-11-01",
+     "causa": "Vittoria: Frosinone–Torino 1-0",
+     "p": 0.0
+    },
+    {
+     "data": "2026-11-07",
+     "causa": "Sconfitta: Cagliari–Frosinone 1-0",
+     "p": 0.1
+    },
+    {
+     "data": "2026-11-22",
+     "causa": "Sconfitta: Milan–Frosinone 5-1",
+     "p": 0.3
+    },
+    {
+     "data": "2026-11-28",
+     "causa": "Vittoria: Frosinone–Parma 3-0",
+     "p": 0.0
+    }
+   ],
+   "orizzonti": {
+    "natale": 0.63,
+    "natale_int": [
+     0.34,
+     0.99
+    ],
+    "pasqua": 2.1,
+    "pasqua_int": [
+     1.16,
+     3.58
+    ],
+    "fine": 2.6,
+    "fine_int": [
+     1.45,
+     4.46
+    ]
+   },
+   "motivi": [
+    {
+     "t": "Classifica in linea con le attese",
+     "d": "giu"
+    },
+    {
+     "t": "Credito dalla scorsa stagione",
+     "d": "giu"
+    },
+    {
+     "t": "Ultima partita positiva",
+     "d": "giu"
+    }
+   ]
+  },
+  {
    "squadra": "Lecce",
    "campionato": "Serie A",
    "allenatore": "Eusebio Di Francesco",
@@ -16523,7 +16250,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -16643,7 +16370,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -16725,7 +16452,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -16845,7 +16572,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -16942,7 +16669,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.03
     ],
     [
@@ -17062,7 +16789,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -17149,7 +16876,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.06
     ],
     [
@@ -17269,7 +16996,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -17371,7 +17098,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -17491,7 +17218,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -17623,7 +17350,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.0
     ],
     [
@@ -17743,7 +17470,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -17840,7 +17567,7 @@
    "debutto_atteso": false,
    "serie": [
     [
-     "2026-11-20T18:01",
+     "2026-11-20T19:01",
      0.01
     ],
     [
@@ -17960,7 +17687,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:02",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -18033,6 +17760,279 @@
      "d": "su"
     }
    ]
+  },
+  {
+   "squadra": "Brentford",
+   "campionato": "Premier League",
+   "allenatore": "Keith Andrews",
+   "interim": 0,
+   "debutto_atteso": false,
+   "serie": [
+    [
+     "2026-11-18T00:37",
+     0.27
+    ],
+    [
+     "2026-11-18T08:01",
+     0.26
+    ],
+    [
+     "2026-11-18T14:01",
+     0.24
+    ],
+    [
+     "2026-11-18T20:01",
+     0.23
+    ],
+    [
+     "2026-11-19T08:01",
+     0.2
+    ],
+    [
+     "2026-11-19T14:01",
+     0.19
+    ],
+    [
+     "2026-11-19T20:01",
+     0.18
+    ],
+    [
+     "2026-11-20T08:01",
+     0.15
+    ],
+    [
+     "2026-11-20T14:01",
+     0.13
+    ],
+    [
+     "2026-11-20T20:01",
+     0.12
+    ],
+    [
+     "2026-11-21T08:01",
+     0.09
+    ],
+    [
+     "2026-11-21T14:01",
+     0.08
+    ],
+    [
+     "2026-11-21T20:01",
+     0.06
+    ],
+    [
+     "2026-11-22T08:01",
+     0.04
+    ],
+    [
+     "2026-11-22T14:01",
+     0.02
+    ],
+    [
+     "2026-11-22T20:02",
+     0.01
+    ],
+    [
+     "2026-11-23T08:02",
+     0.0
+    ],
+    [
+     "2026-11-23T15:01",
+     0.0
+    ],
+    [
+     "2026-11-23T21:01",
+     0.0
+    ],
+    [
+     "2026-11-24T08:01",
+     0.25
+    ],
+    [
+     "2026-11-24T14:01",
+     0.22
+    ],
+    [
+     "2026-11-24T20:01",
+     0.19
+    ],
+    [
+     "2026-11-25T08:01",
+     0.13
+    ],
+    [
+     "2026-11-25T14:01",
+     0.1
+    ],
+    [
+     "2026-11-25T20:01",
+     0.07
+    ],
+    [
+     "2026-11-26T08:01",
+     0.04
+    ],
+    [
+     "2026-11-26T14:01",
+     0.03
+    ],
+    [
+     "2026-11-26T20:01",
+     0.02
+    ],
+    [
+     "2026-11-27T08:01",
+     0.01
+    ],
+    [
+     "2026-11-27T14:01",
+     0.01
+    ],
+    [
+     "2026-11-27T20:01",
+     0.0
+    ],
+    [
+     "2026-11-28T08:01",
+     0.0
+    ],
+    [
+     "2026-11-28T14:01",
+     0.0
+    ],
+    [
+     "2026-11-28T20:01",
+     0.02
+    ],
+    [
+     "2026-11-29T08:02",
+     0.02
+    ],
+    [
+     "2026-11-29T14:02",
+     0.0
+    ],
+    [
+     "2026-11-29T20:02",
+     0.01
+    ],
+    [
+     "2026-11-30T08:01",
+     0.01
+    ],
+    [
+     "2026-11-30T14:01",
+     0.01
+    ],
+    [
+     "2026-11-30T19:01",
+     0.0
+    ]
+   ],
+   "p": 0.0,
+   "variazione": 0.0,
+   "ufficiale": false,
+   "prossima": "2026-12-02 21:15",
+   "prossima_avversario": "Arsenal",
+   "prossima_casa": true,
+   "eventi": [
+    {
+     "data": "2026-08-22",
+     "causa": "Vittoria: Brentford–Tottenham 3-0",
+     "p": 0.1
+    },
+    {
+     "data": "2026-08-30",
+     "causa": "Pareggio: Leeds–Brentford 1-1",
+     "p": 0.2
+    },
+    {
+     "data": "2026-09-05",
+     "causa": "Pareggio: Brentford–Sunderland 1-1",
+     "p": 0.3
+    },
+    {
+     "data": "2026-09-12",
+     "causa": "Pareggio: Bournemouth–Brentford 2-2",
+     "p": 0.3
+    },
+    {
+     "data": "2026-09-18",
+     "causa": "Vittoria: Brentford–Chelsea 3-0",
+     "p": 0.1
+    },
+    {
+     "data": "2026-10-10",
+     "causa": "Pareggio: Aston Villa–Brentford 2-2",
+     "p": 0.3
+    },
+    {
+     "data": "2026-10-17",
+     "causa": "Sconfitta: Brentford–Liverpool 1-2",
+     "p": 0.6
+    },
+    {
+     "data": "2026-10-25",
+     "causa": "Pareggio: Hull–Brentford 1-1",
+     "p": 1.2
+    },
+    {
+     "data": "2026-10-28",
+     "causa": "KO in EFL Cup: Sunderland–Brentford 3-2",
+     "p": 0.1
+    },
+    {
+     "data": "2026-10-31",
+     "causa": "Vittoria: Brentford–Nott'm Forest 2-0",
+     "p": 0.2
+    },
+    {
+     "data": "2026-11-08",
+     "causa": "Sconfitta: Brighton–Brentford 2-0",
+     "p": 5.4
+    },
+    {
+     "data": "2026-11-23",
+     "causa": "Vittoria: Brentford–Everton 4-0",
+     "p": 0.3
+    },
+    {
+     "data": "2026-11-28",
+     "causa": "Vittoria: Man United–Brentford 0-4",
+     "p": 0.0
+    }
+   ],
+   "motivi": [
+    {
+     "t": "Buon periodo",
+     "d": "giu"
+    },
+    {
+     "t": "Ultima partita positiva",
+     "d": "giu"
+    },
+    {
+     "t": "Club paziente",
+     "d": "giu"
+    }
+   ],
+   "orizzonti": {
+    "natale": 2.59,
+    "natale_int": [
+     2.02,
+     3.29
+    ],
+    "pasqua": 22.44,
+    "pasqua_int": [
+     20.08,
+     27.05
+    ],
+    "fine": 28.44,
+    "fine_int": [
+     25.17,
+     34.3
+    ]
+   }
   },
   {
    "squadra": "Bournemouth",
@@ -18198,7 +18198,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
@@ -18317,7 +18317,7 @@
     ],
     "pasqua": 10.1,
     "pasqua_int": [
-     7.71,
+     7.7,
      11.99
     ],
     "fine": 12.97,
@@ -18339,7 +18339,7 @@
      0.0
     ],
     [
-     "2026-11-30T18:01",
+     "2026-11-30T19:01",
      0.0
     ]
    ],
