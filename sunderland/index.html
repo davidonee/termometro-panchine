@@ -6,6 +6,7 @@
 <link rel="canonical" href="https://termometropanchine.it/sunderland/">
 <title>Régis Le Bris (Sunderland): probabilità di esonero – Termometro Panchine</title>
 <meta name="description" content="Probabilità di esonero o addio di Régis Le Bris (Sunderland, Premier League): prima della prossima partita ed entro varie finestre temporali.">
+<!--lingue--><link rel="alternate" hreflang="it" href="https://termometropanchine.it/sunderland/"><link rel="alternate" hreflang="en" href="https://termometropanchine.it/en/sunderland/"><link rel="alternate" hreflang="de" href="https://termometropanchine.it/de/sunderland/"><link rel="alternate" hreflang="x-default" href="https://termometropanchine.it/sunderland/"><!--/lingue-->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -130,6 +131,11 @@ footer a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft
 .mc .h{display:flex;align-items:center;gap:10px}.mc .w{flex:1;min-width:0;display:flex;flex-direction:column}.mc .nm{font-weight:600}.mc .tm{font-size:12px;color:var(--mut)}.mc .pp{font-size:16px}
 .mot{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;padding:5px 9px;border-radius:999px;background:var(--surf2);border:1px solid var(--line);color:var(--soft)}
 .chip.su i{color:#FF8A3D}.chip.giu i{color:#4FC3F7}.chip i{font-style:normal;font-weight:700}
+/* bandierine della lingua (Davide 14/12/2026): in alto a destra; quella della lingua in uso piena, le altre più tenui */
+.lingue{display:flex;gap:2px;margin-left:auto;flex:none}.lingue a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:40px;border-radius:8px;opacity:.5}
+.lingue a:hover{opacity:.85}.lingue a[aria-current]{opacity:1}.lingue svg{display:block;width:22px;height:15px;border-radius:3px;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+.lingue a[aria-current] svg{box-shadow:0 0 0 2px #FF8A3D}
+header .lingue{position:relative;z-index:1;justify-content:flex-end;margin:-18px -8px -4px 0}.lingue a{height:34px}   /* lista: riga propria in alto a destra, sopra il titolo (a 320px non ci stanno accanto) */
 .inc .it{margin:0 0 6px;font-size:14px;line-height:1.5;color:var(--tx)}.inc p{margin:0 0 8px;font-size:13px;line-height:1.5;color:var(--soft)}.inc .nb{font-size:12px;color:var(--mut)}
 </style>
 </head>
@@ -158,14 +164,49 @@ Hoffenheim:'TSG',Freiburg:'SCF',Mainz:'M05',Augsburg:'FCA',Paderborn:'SCP'};
 const NOME={'Man United':'Manchester United','Man City':'Manchester City',"Nott'm Forest":'Nottingham Forest',Hull:'Hull City',Ipswich:'Ipswich Town',Leeds:'Leeds United',Coventry:'Coventry City',
 'Bayern Munich':'Bayern Monaco',Dortmund:'Borussia Dortmund','Ein Frankfurt':'Eintracht Francoforte','FC Koln':'Colonia',"M'gladbach":'Mönchengladbach',Leverkusen:'Bayer Leverkusen',
 'RB Leipzig':'Lipsia',Stuttgart:'Stoccarda',Freiburg:'Friburgo',Hamburg:'Amburgo','Werder Bremen':'Werder Brema','Union Berlin':'Union Berlino'};
-const nm=s=>NOME[s]||s;
+const NOME_EN={'Man United':'Manchester United','Man City':'Manchester City',"Nott'm Forest":'Nottingham Forest',Hull:'Hull City',Ipswich:'Ipswich Town',Leeds:'Leeds United',Coventry:'Coventry City',
+'Bayern Munich':'Bayern Munich',Dortmund:'Borussia Dortmund','Ein Frankfurt':'Eintracht Frankfurt','FC Koln':'FC Köln',"M'gladbach":'Mönchengladbach',Leverkusen:'Bayer Leverkusen',Sudtirol:'Südtirol'};
+const NOME_DE={'Man United':'Manchester United','Man City':'Manchester City',"Nott'm Forest":'Nottingham Forest',Hull:'Hull City',Ipswich:'Ipswich Town',Leeds:'Leeds United',Coventry:'Coventry City',
+'Bayern Munich':'Bayern München',Dortmund:'Borussia Dortmund','Ein Frankfurt':'Eintracht Frankfurt','FC Koln':'1. FC Köln',"M'gladbach":'Borussia Mönchengladbach',Leverkusen:'Bayer Leverkusen',
+Freiburg:'SC Freiburg',Hamburg:'Hamburger SV',Stuttgart:'VfB Stuttgart',Mainz:'Mainz 05',Augsburg:'FC Augsburg',Hoffenheim:'TSG Hoffenheim',Paderborn:'SC Paderborn',Elversberg:'SV Elversberg',
+Napoli:'SSC Neapel',Milan:'AC Mailand',Inter:'Inter Mailand',Roma:'AS Rom',Lazio:'Lazio Rom',Juventus:'Juventus Turin',Torino:'FC Turin',Fiorentina:'AC Florenz',Sudtirol:'Südtirol'};
+// lingua della pagina (Davide 14/12/2026): /en/ e /de/ hanno window.LINGUA, messo dal generatore live/pagine_squadre.py; T(italiano, inglese, tedesco)
+const LINGUE=['it','en','de'], L=LINGUE.includes(window.LINGUA)?window.LINGUA:'it', IX=LINGUE.indexOf(L), LOC=['it-IT','en-GB','de-DE'][IX];
+const T=(it,en,de)=>[it,en,de][IX];
+const NOMI=[NOME,NOME_EN,NOME_DE][IX];
+const nm=s=>NOMI[s]||s;
 // pagine vere per squadra (Davide 24/11/2026, per Google): /inter/ apre la scheda dell'Inter. RADICE = indirizzo della pagina principale;
 // le pagine delle squadre stanno un livello sotto (window.RADICE='../', messo dal generatore live/pagine_squadre.py)
 const RADICE=new URL(window.RADICE||'./',location.href).href.replace(/[?#].*$/,'');
+const SITO=new URL(window.SITO||window.RADICE||'./',location.href).href.replace(/[?#].*$/,'');   // radice del sito: dati e loghi (nelle lingue è la cartella sopra /en/, /de/)
 const via=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){} if(h)return h; const u=location.href.split(/[?#]/)[0]; return u.startsWith(RADICE)?u.slice(RADICE.length).replace(/(^|\/)index\.html$/,'').replace(/\/$/,''):''};   // /index.html = pagina principale
 const linkSq=sq=>RADICE+slug(sq)+'/';
-const NOMI_RE=new RegExp(Object.keys(NOME).sort((x,y)=>y.length-x.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
-const nmTesto=t=>String(t).replace(NOMI_RE,k=>NOME[k]);   // nomi delle squadre estere dentro le righe di 'Movimenti'   // nome mostrato; la chiave dei dati resta quella del motore
+const NOMI_RE=new RegExp(Object.keys(NOMI).sort((x,y)=>y.length-x.length).map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
+const nmTesto=t=>String(t).replace(NOMI_RE,k=>NOMI[k]);   // nomi delle squadre estere dentro le righe di 'Movimenti'   // nome mostrato; la chiave dei dati resta quella del motore
+const TD=[[/^Vittoria in (.+?): /,'Win ($1): ','Sieg ($1): '],[/^KO in (.+?): /,'Defeat ($1): ','Niederlage ($1): '],[/^Pareggio in (.+?): /,'Draw ($1): ','Remis ($1): '],
+ [/^Vittoria: /,'Win: ','Sieg: '],[/^Sconfitta: /,'Defeat: ','Niederlage: '],[/^Pareggio: /,'Draw: ','Remis: '],
+ [/, passa ai rigori/,', through on penalties',', weiter im Elfmeterschießen'],[/, fuori ai rigori/,', out on penalties',', raus im Elfmeterschießen'],
+ [/chiusi ultimatum e fiducia|chiusi fiducia e ultimatum/,'ultimatum and backing settled','Ultimatum und Rückendeckung erledigt'],[/chiuso ultimatum/,'ultimatum settled','Ultimatum erledigt'],
+ [/chiusa fiducia/,'backing settled','Rückendeckung erledigt'],[/pesano le notizie della settimana prima/i,"last week's news still weighs",'Nachrichten der Vorwoche wirken nach'],
+ [/^Ultimatum: decisiva la prossima partita/,'Ultimatum: next match decisive','Ultimatum: nächstes Spiel entscheidend'],[/^Comunicato ufficiale del club/,'Official club statement','Offizielle Mitteilung des Vereins'],
+ [/^Nuovo allenatore/,'New coach','Neuer Trainer'],[/^Segnali forti dalla società/,'Strong signals from the club','Deutliche Signale vom Verein'],[/^Segnali dalla società/,'Signals from the club','Signale vom Verein'],
+ [/^Segnali dall'allenatore/,'Signals from the coach','Signale vom Trainer'],[/^Notizie sul sostituto/,'Reports of a successor','Berichte über einen Nachfolger'],[/^Si parla del sostituto/,'Successor being discussed','Nachfolger im Gespräch'],
+ [/^Smentite sul sostituto/,'Successor reports denied','Nachfolger-Gerüchte dementiert'],[/^Panchina in discussione/,'Job in question','Trainer in der Kritik'],[/^Fiducia dalla società/,'Backing from the club','Rückendeckung vom Verein'],
+ [/^Rinnovo del contratto/,'Contract extension','Vertragsverlängerung'],[/^Ultima partita andata male/,'Last match went badly','Letztes Spiel ging schief'],[/^Ultima partita positiva/,'Good last match','Letztes Spiel positiv'],
+ [/^Periodo negativo/,'Bad run','Negativlauf'],[/^Buon periodo/,'Good run','Gute Phase'],[/^Classifica sotto le attese/,'Table position below expectations','Tabellenplatz unter den Erwartungen'],
+ [/^Classifica in linea con le attese/,'Table position in line with expectations','Tabellenplatz im Rahmen der Erwartungen'],[/^Club che cambia spesso/,'Club changes coach often','Verein wechselt oft den Trainer'],
+ [/^Club paziente/,'Patient club','Geduldiger Verein'],[/^Poco credito dalla scorsa stagione/,'Little credit from last season','Wenig Kredit aus der Vorsaison'],[/^Credito dalla scorsa stagione/,'Credit from last season','Kredit aus der Vorsaison'],
+ [/^Arrivato da poco/,'Recently appointed','Erst kürzlich gekommen'],[/^Soluzione temporanea/,'Interim solution','Übergangslösung'],[/^Nuova proprietà/,'New owners','Neue Eigentümer'],
+ [/^In attesa del debutto/,'Awaiting debut','Wartet auf das Debüt'],[/^Giorni passati senza novità/,'Days without news','Tage ohne Neuigkeiten'],
+ [/^Per tutti, in questo momento: /,'For everyone right now: ','Für alle gerade: '],
+ [/(siamo a inizio stagione|siamo in autunno|siamo a fine stagione), il periodo dell'anno in cui si cambia (di più|di meno)/,(m,a,b)=>({'siamo a inizio stagione':"it's the start of the season",'siamo in autunno':"it's autumn",'siamo a fine stagione':"it's the end of the season"}[a])+', the time of year with '+(b==='di più'?'the most':'the fewest')+' changes',
+   (m,a,b)=>({'siamo a inizio stagione':'die Saison hat gerade begonnen','siamo in autunno':'es ist Herbst','siamo a fine stagione':'die Saison geht zu Ende'}[a])+', die Zeit im Jahr mit den '+(b==='di più'?'meisten':'wenigsten')+' Wechseln'],
+ [/c'è la sosta, che dà più tempo alle società per decidere/,"there's a break in the fixtures, which gives clubs more time to decide",'es ist Spielpause, das gibt den Vereinen mehr Zeit für Entscheidungen'],
+ [/c'è la sosta, e durante le soste si cambia di meno/,"there's a break in the fixtures, and fewer changes happen during breaks",'es ist Spielpause, und in Pausen wird seltener gewechselt'],
+ [/si rigioca tra pochi giorni, e c'è meno tempo per decidere/,'the next match is only a few days away, leaving less time to decide','in wenigen Tagen wird wieder gespielt, da bleibt weniger Zeit für Entscheidungen'],
+ [/si rigioca tra pochi giorni, e i turni ravvicinati aumentano la pressione/,'the next match is only a few days away, and the packed schedule adds pressure','in wenigen Tagen wird wieder gespielt, und die dichten Spieltage erhöhen den Druck'],
+ [/, e (?=[a-zA-Z'])/,', and ',', und ']];
+const trD=t=>{t=String(t);if(!IX)return t;for(const r of TD)t=t.replace(r[0],r[IX]);return t.replace(/^(For everyone right now: |Für alle gerade: )(\p{Ll})/u,(m,a,b)=>a+(IX===2?b.toUpperCase():b))};
 const slug=s=>s.normalize('NFKD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const HEAT=[[0.5,'#4FC3F7'],[2,'#9BE15D'],[5,'#FFC94A'],[12,'#FF8A3D'],[1e9,'#FF4D4D']];
@@ -177,25 +218,27 @@ const heat=a=>{if(st.m!=='p'&&!a.ufficiale){const v=a.orizzonti?a.orizzonti[OR[s
 const fill=p=>Math.max(3,Math.min(100,100*Math.log10(1+p)/Math.log10(41)));   // scala logaritmica: 40% = pieno
 const term=a=>{if(st.m!=='p'){const v=V(a);return v<0||a.ufficiale||a.debutto_atteso?'':`<span class="term"><i style="width:${Math.max(3,v).toFixed(1)}%;--bs:${(10000/Math.max(3,v)).toFixed(0)}%"></i></span>`}
   return (a.debutto_atteso||a.ufficiale||oggi(a))?'':`<span class="term"><i style="width:${fill(a.p).toFixed(1)}%;--bs:${(10000/fill(a.p)).toFixed(0)}%"></i></span>`};
-const pct=x=>(x>=0.1?x.toFixed(1):'<0,1').replace('.',',')+'%';   // mai 0%: statisticamente non è mai zero
+const dec=t=>IX===1?String(t):String(t).replace('.',',');
+const pct=x=>dec(x>=0.1?x.toFixed(1):'<0.1')+'%';   // mai 0%: statisticamente non è mai zero
 let D=null, st={lega:'Serie A',sort:'p',chart:false,m:'p'};
 try{const v=JSON.parse(localStorage.getItem('bp')||'{}');Object.assign(st,{lega:v.lega||st.lega,sort:v.sort==='v'?'v':'p',m:v.m||st.m})}catch(e){}   // lega e orizzonte sono ricontrollati in render(), quando ci sono i dati
 const save=()=>{try{localStorage.setItem('bp',JSON.stringify({lega:st.lega,sort:st.sort,m:st.m}))}catch(e){}};
 const SENZA_LOGO=new Set();
 function badge(sq,big){const [bg,fg]=COL[sq]||['#39414D','#fff'];const s=esc(SIG[sq]||sq.slice(0,3).toUpperCase()),g=slug(sq);
   if(SENZA_LOGO.has(g))return `<span class="badge${big?' lg':''}" style="background:${bg};color:${fg}"><span>${s}</span></span>`;
-  return `<span class="badge${big?' lg':''}" style="background:${bg};color:${fg}"><span>${s}</span><img src="${RADICE}loghi/${g}.png" alt="" style="display:none" onload="this.style.display='block';this.previousElementSibling.remove();this.parentNode.style.background='transparent'" onerror="SENZA_LOGO.add('${g}');this.remove()"></span>`;}
+  return `<span class="badge${big?' lg':''}" style="background:${bg};color:${fg}"><span>${s}</span><img src="${SITO}loghi/${g}.png" alt="" style="display:none" onload="this.style.display='block';this.previousElementSibling.remove();this.parentNode.style.background='transparent'" onerror="SENZA_LOGO.add('${g}');this.remove()"></span>`;}
 function chg(x,a){if(x==null)return '';if(a.ufficiale||a.debutto_atteso)return '<span class="chg">—</span>';if(st.m==='p'&&oggi(a))return '';const v=Math.round(x*10)/10;
-  if(Math.abs(v)<0.05)return '<span class="chg">= 0</span>';return `<span class="chg ${v>0?'up':'dn'}">${v>0?'▲ +':'▼ '}${String(v).replace('.',',')} pt</span>`}
+  if(Math.abs(v)<0.05)return '<span class="chg">= 0</span>';return `<span class="chg ${v>0?'up':'dn'}">${v>0?'▲ +':'▼ '}${dec(v)} ${T('pt','pts','Pkt.')}</span>`}
 const OR={h:'halloween',n:'natale',q:'pasqua',s:'fine'};
 const V=a=>st.m==='p'?a.p:((a.orizzonti||{})[OR[st.m]]??-1), DV=a=>st.m==='p'?a.variazione:null;
-const METR={p:['⚽','Prossima'],h:['🎃','Halloween'],n:['🎄','Natale'],q:['🐣','Pasqua'],s:['🏁','Fine stagione']};
-const ENTRO={p:'prima della prossima partita',h:'entro Halloween',n:'entro Natale',q:'entro Pasqua',s:'entro la fine della stagione'};
+const METR={p:['⚽',T('Prossima','Next match','Nächstes Spiel')],h:['🎃','Halloween'],n:['🎄',T('Natale','Christmas','Weihnachten')],q:['🐣',T('Pasqua','Easter','Ostern')],s:['🏁',T('Fine stagione','End of season','Saisonende')]};
+const ENTRO={p:T('prima della prossima partita','before the next match','vor dem nächsten Spiel'),h:T('entro Halloween','by Halloween','bis Halloween'),n:T('entro Natale','by Christmas','bis Weihnachten'),
+  q:T('entro Pasqua','by Easter','bis Ostern'),s:T('entro la fine della stagione','by the end of the season','bis zum Saisonende')};
 const attivi=()=>Object.keys(METR).filter(k=>k==='p'||D.allenatori.some(a=>(a.orizzonti||{})[OR[k]]!=null));   // una data passata (es. Natale) sparisce da sola
 function metrica(){const A=attivi();if(A.length<2)return '';   // a fine stagione resta solo la prossima partita: niente selettore
-  return `<section class="sec" style="padding-bottom:0"><div class="seg or" role="group" aria-label="Entro quando">${A.map(k=>`<button aria-pressed="${st.m===k}" data-m="${k}">${METR[k][0]}<span>${METR[k][1]}</span></button>`).join('')}</div></section>`}
+  return `<section class="sec" style="padding-bottom:0"><div class="seg or" role="group" aria-label="${T('Entro quando','By when','Bis wann')}">${A.map(k=>`<button aria-pressed="${st.m===k}" data-m="${k}">${METR[k][0]}<span>${METR[k][1]}</span></button>`).join('')}</div></section>`}
 const pint=x=>(x<1?'<1':x>99?'>99':Math.round(x))+'%';   // orizzonti: numero intero, è una stima; mai 0% né 100%
-function pprossima(a){const o=oggi(a);return o?`<span class="oggi"><small>In campo oggi</small>${o}</span>`:a.ufficiale?'Esonerato':a.debutto_atteso?'—':pct(a.p)}   // prossima partita
+function pprossima(a){const o=oggi(a);return o?`<span class="oggi"><small>${T('In campo oggi','Playing today','Spielt heute')}</small>${o}</span>`:a.ufficiale?T('Esonerato','Sacked','Entlassen'):a.debutto_atteso?'—':pct(a.p)}   // prossima partita
 // Feste (Davide 18/11/2026): scegliendo 🎄 scendono panettoni (19/11: «mangia il panettone?») e passa la slitta di Babbo Natale con le renne (le lucine restano accese nella fascia, vedi luci());
 // scegliendo 🐣 scendono ovetti e passano coniglietti e agnellini. Tre secondi e mezzo, solo decorazione: sopra la pagina, non blocca
 // i tocchi, niente se il dispositivo chiede meno animazioni. Fine stagione: niente.
@@ -259,37 +302,53 @@ function festa(tipo){
       if(px>-40&&px<W+40)emoji(b.e,px,py,b.sz,al)}
     if(t<DUR)requestAnimationFrame(passo);else c.remove()}
   requestAnimationFrame(passo)}
-function pshow(a){return st.m==='p'?pprossima(a):a.ufficiale?'Esonerato':a.debutto_atteso||V(a)<0?'—':pint(V(a))}
+function pshow(a){return st.m==='p'?pprossima(a):a.ufficiale?T('Esonerato','Sacked','Entlassen'):a.debutto_atteso||V(a)<0?'—':pint(V(a))}
 
 const LEGHE=[['Serie A','Serie A'],['Serie B','Serie B'],['Premier League','Premier'],['Bundesliga','Bundesliga']];
-const MENU=[['','Panchine'],['perche','Motivazioni'],['cambi','Cambi di panchina'],['come','Il Termometro']];
+const MENU=[['',T('Panchine','Managers','Trainer')],['perche',T('Motivazioni','Reasons','Gründe')],['cambi',T('Cambi di panchina','Managerial changes','Trainerwechsel')],['come',T('Il Termometro','About','Über uns')]];
+// bandierine (Davide 14/12/2026): portano alla stessa pagina nell'altra lingua; la scelta resta ricordata in questo browser
+const BAND={it:'<svg viewBox="0 0 3 2"><path fill="#009246" d="M0 0h1v2H0z"/><path fill="#fff" d="M1 0h1v2H1z"/><path fill="#CE2B37" d="M2 0h1v2H2z"/></svg>',
+  en:'<svg viewBox="0 0 60 30"><clipPath id="uk"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="uk2"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk2)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg>',
+  de:'<svg viewBox="0 0 5 3"><path d="M0 0h5v3H0z"/><path fill="#D00" d="M0 1h5v2H0z"/><path fill="#FFCE00" d="M0 2h5v1H0z"/></svg>'};
+const NLING={it:'Italiano',en:'English',de:'Deutsch'};
+function inLingua(k){const h=via();let p='';if(h&&D&&D.allenatori.some(a=>slug(a.squadra)===h))p=h+'/';else if(MENU.some(([x])=>x&&x===h))p='#'+h;return SITO+(k==='it'?'':k+'/')+p}
+const bandiere=()=>`<nav class="lingue" aria-label="${T('Lingua','Language','Sprache')}">${LINGUE.map(k=>`<a href="${inLingua(k)}" hreflang="${k}" lang="${k}" data-lingua="${k}" aria-label="${NLING[k]}" title="${NLING[k]}"${k===L?' aria-current="true"':''}>${BAND[k]}</a>`).join('')}</nav>`;
 const ICONA='<svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
 const menuBtn=()=>`<button class="menub" data-menu="1" aria-label="Menu">${ICONA}</button>`;
 function drawer(){if(!st.menu)return '';const h=via();
   return `<div class="velo" data-chiudi="1"></div><nav class="drawer" aria-label="Menu"><div class="dt">Termometro Panchine</div>
   ${MENU.map(([k,t])=>`<a href="${k?'#'+k:RADICE}" ${(h===k||(!k&&!MENU.some(([x])=>x&&x===h)&&!D.allenatori.some(a=>slug(a.squadra)===h)))?'aria-current="page"':''}>${t}</a>`).join('')}</nav>`}
-const barra=(indietro)=>`<div class="topbar">${menuBtn()}${indietro?`<a class="back" href="${RADICE}">‹ Tutte le panchine</a>`:`<a class="back" href="${RADICE}">Termometro Panchine</a>`}</div>`;
-const ordinale=n=>n+'°';
+const barra=(indietro)=>`<div class="topbar">${menuBtn()}${indietro?`<a class="back" href="${RADICE}">‹ ${T('Tutte le panchine','All managers','Alle Trainer')}</a>`:`<a class="back" href="${RADICE}">Termometro Panchine</a>`}${bandiere()}</div>`;
+const ordinale=n=>IX===1?n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th'):IX===2?n+'.':n+'°';
 function cambi(){const C=(D.cambi||[]).slice().reverse();const top=C.filter(c=>c.rango&&c.rango<=3).length;
   const colR=r=>!r?'#9BA6C0':r===1?'#FF4D4D':r<=3?'#FF8A3D':r<=5?'#FFC94A':'#9BE15D';     // colore dalla posizione, non dalla percentuale
   const card=c=>`<div class="cb" style="--h:${colR(c.rango)}"><div class="r1">${badge(c.squadra)}<div><span class="nm">${esc(c.allenatore)}</span><span class="tm">${esc(nm(c.squadra))} · ${esc(c.campionato)}</span></div></div>
-   <div class="r2"><span class="pp rkb">${c.rango===1?'Il più a rischio':c.rango?`${ordinale(c.rango)} più a rischio`:'—'}</span><span class="rk">${c.rango?`della ${esc(c.campionato)} dopo l'ultima partita`:''}</span></div>
-   <div class="r3">Ultima partita: ${esc(c.partita)} (${c.data.split('-').reverse().slice(0,2).join('/')})${c.p_comunicato!=null?`<br>Prima del comunicato: ${pct(c.p_comunicato)}`:''}
-   <br><span class="tag" style="margin-left:0">${c.pubblicata?'PUBBLICATA':'STIMA RICOSTRUITA'}</span></div></div>`;
-  return `${barra(false)}<section class="pag"><h2>Cambi di panchina</h2>
-   <p>Il Termometro non nasconde i suoi errori: ogni cambio di panchina resta qui, con la posizione che gli dava prima.</p>
-   <p>${!C.length?'In questa stagione nessun allenatore ha ancora lasciato la panchina.':C.length===1?`In questa stagione un allenatore ha lasciato la panchina. Dopo l'ultima partita, il Termometro ${top?'lo metteva':'non lo metteva'} tra i 3 più a rischio del suo campionato.`:`In questa stagione ${C.length} allenatori hanno lasciato la panchina. In ${top} casi su ${C.length}, dopo l'ultima partita, il Termometro li metteva tra i 3 più a rischio del loro campionato.`}</p>
-   <p style="font-size:12px;color:var(--mut)">La posizione è quella nella classifica del rischio del Termometro subito dopo l'ultima partita giocata. Prima del 27/10 il sito non era online, e Premier League e Bundesliga sono arrivate dopo: per quei casi è la stima ricostruita, con i soli dati delle stagioni precedenti.</p></section>
-   ${C.map(card).join('')}<footer>Esoneri e addii di Serie A, Serie B, Premier League e Bundesliga, dal più recente.</footer>`}
+   <div class="r2"><span class="pp rkb">${c.rango===1?T('Il più a rischio','Most at risk','Am stärksten gefährdet'):c.rango?T(`${ordinale(c.rango)} più a rischio`,`${ordinale(c.rango)} most at risk`,`${ordinale(c.rango)} am stärksten gefährdet`):'—'}</span><span class="rk">${c.rango?T(`della ${esc(c.campionato)} dopo l'ultima partita`,`in the ${esc(c.campionato)} after the last match`,`in der ${esc(c.campionato)} nach dem letzten Spiel`):''}</span></div>
+   <div class="r3">${T('Ultima partita','Last match','Letztes Spiel')}: ${esc(nmTesto(c.partita))} (${c.data.split('-').reverse().slice(0,2).join('/')})${c.p_comunicato!=null?`<br>${T('Prima del comunicato','Before the announcement','Vor der Mitteilung')}: ${pct(c.p_comunicato)}`:''}
+   <br><span class="tag" style="margin-left:0">${c.pubblicata?T('PUBBLICATA','PUBLISHED','VERÖFFENTLICHT'):T('STIMA RICOSTRUITA','RECONSTRUCTED ESTIMATE','NACHTRÄGLICHE SCHÄTZUNG')}</span></div></div>`;
+  const intro=!C.length?T('In questa stagione nessun allenatore ha ancora lasciato la panchina.','No manager has left his job yet this season.','In dieser Saison hat noch kein Trainer seinen Posten verloren.')
+   :C.length===1?T(`In questa stagione un allenatore ha lasciato la panchina. Dopo l'ultima partita, il Termometro ${top?'lo metteva':'non lo metteva'} tra i 3 più a rischio del suo campionato.`,
+      `One manager has left his job this season. After his last match, the Termometro ${top?'had':'did not have'} him among the 3 most at risk in his league.`,
+      `In dieser Saison hat ein Trainer seinen Posten verloren. Nach seinem letzten Spiel ${top?'zählte':'zählte'} ihn das Termometro ${top?'':'nicht '}zu den 3 am stärksten gefährdeten seiner Liga.`)
+   :T(`In questa stagione ${C.length} allenatori hanno lasciato la panchina. In ${top} casi su ${C.length}, dopo l'ultima partita, il Termometro li metteva tra i 3 più a rischio del loro campionato.`,
+      `${C.length} managers have left their jobs this season. In ${top} of ${C.length} cases, after the last match, the Termometro had them among the 3 most at risk in their league.`,
+      `In dieser Saison haben ${C.length} Trainer ihren Posten verloren. In ${top} von ${C.length} Fällen zählte das Termometro sie nach dem letzten Spiel zu den 3 am stärksten gefährdeten ihrer Liga.`);
+  return `${barra(false)}<section class="pag"><h2>${T('Cambi di panchina','Managerial changes','Trainerwechsel')}</h2>
+   <p>${T('Il Termometro non nasconde i suoi errori: ogni cambio di panchina resta qui, con la posizione che gli dava prima.','The Termometro does not hide its mistakes: every managerial change stays here, with the ranking it gave beforehand.','Das Termometro versteckt seine Fehler nicht: Jeder Trainerwechsel bleibt hier stehen, mit dem Platz, den es dem Trainer vorher gab.')}</p>
+   <p>${intro}</p>
+   <p style="font-size:12px;color:var(--mut)">${T("La posizione è quella nella classifica del rischio del Termometro subito dopo l'ultima partita giocata. Prima del 27/10 il sito non era online, e Premier League e Bundesliga sono arrivate dopo: per quei casi è la stima ricostruita, con i soli dati delle stagioni precedenti.",
+     "The ranking is the Termometro's risk ranking right after the last match played. Before 27/10 the site was not online, and the Premier League and Bundesliga were added later: for those cases it is a reconstructed estimate, using only data from previous seasons.",
+     "Der Platz ist der in der Risikorangliste des Termometro direkt nach dem letzten Spiel. Vor dem 27.10. war die Seite nicht online, Premier League und Bundesliga kamen später dazu: Für diese Fälle ist es eine nachträgliche Schätzung, nur mit Daten früherer Saisons.")}</p></section>
+   ${C.map(card).join('')}<footer>${T('Esoneri e addii di Serie A, Serie B, Premier League e Bundesliga, dal più recente.','Sackings and departures in Serie A, Serie B, the Premier League and the Bundesliga, most recent first.','Entlassungen und Abgänge in Serie A, Serie B, Premier League und Bundesliga, die neuesten zuerst.')}</footer>`}
 function perche(){const A=D.allenatori.filter(a=>a.campionato===st.lega&&!a.ufficiale).slice().sort((x,y)=>(x.debutto_atteso-y.debutto_atteso)||(y.p-x.p));
-  return `${barra(false)}<section class="pag"><h2>Motivazioni</h2><p>I motivi che oggi pesano di più sulla probabilità di ogni allenatore di lasciare prima della prossima partita. <span style="color:#FF8A3D">▲</span> alza il rischio, <span style="color:#4FC3F7">▼</span> lo abbassa.</p></section>
-  <nav class="sec" aria-label="Campionato"><div class="seg">${LEGHE.map(([l,t])=>`<button aria-pressed="${st.lega===l}" data-lega="${l}">${t}</button>`).join('')}</div></nav>
-  ${D.motivi_comuni?`<div class="gen">${esc(D.motivi_comuni)}</div>`:''}
+  return `${barra(false)}<section class="pag"><h2>${T('Motivazioni','Reasons','Gründe')}</h2><p>${T("I motivi che oggi pesano di più sulla probabilità di ogni allenatore di lasciare prima della prossima partita.","The factors weighing most today on each manager's chance of leaving before the next match.","Die Faktoren, die heute am stärksten beeinflussen, wie wahrscheinlich ein Trainer vor dem nächsten Spiel gehen muss.")} <span style="color:#FF8A3D">▲</span> ${T('alza il rischio','raises the risk','erhöht das Risiko')}, <span style="color:#4FC3F7">▼</span> ${T('lo abbassa','lowers it','senkt es')}.</p></section>
+  <nav class="sec" aria-label="${T('Campionato','League','Liga')}"><div class="seg">${LEGHE.map(([l,t])=>`<button aria-pressed="${st.lega===l}" data-lega="${l}">${t}</button>`).join('')}</div></nav>
+  ${D.motivi_comuni?`<div class="gen">${esc(trD(D.motivi_comuni))}</div>`:''}
   ${A.map(a=>`<a class="mc" style="--h:${a.debutto_atteso?'#9BA6C0':HEAT.find(([t])=>a.p<t)[1]}" href="${linkSq(a.squadra)}"><div class="h">${badge(a.squadra)}<div class="w"><span class="nm">${esc(a.allenatore)}</span><span class="tm">${esc(nm(a.squadra))}</span></div><span class="pp">${pprossima(a)}</span></div>
-   <div class="mot">${(a.motivi||[]).map(m=>`<span class="chip ${m.d}"><i>${m.d==='su'?'▲':'▼'}</i>${esc(m.t)}</span>`).join('')||'<span class="chip">Niente di particolare</span>'}</div></a>`).join('')}
-  <footer>I motivi sono in ordine di peso. Non sono tutti i fattori considerati, solo i principali.</footer>`}
-function come(){return `${barra(false)}<section class="pag chi"><h2>Il Termometro</h2>
- <p>Ogni settimana escono decine di titoli su panchine "in bilico" ed esoneri "imminenti", spesso firmati da "insider" che non devono mai rendere conto di quando sbagliano.</p>
+   <div class="mot">${(a.motivi||[]).map(m=>`<span class="chip ${m.d}"><i>${m.d==='su'?'▲':'▼'}</i>${esc(trD(m.t))}</span>`).join('')||`<span class="chip">${T('Niente di particolare','Nothing in particular','Nichts Besonderes')}</span>`}</div></a>`).join('')}
+  <footer>${T('I motivi sono in ordine di peso. Non sono tutti i fattori considerati, solo i principali.','Reasons are listed by weight. They are not all the factors considered, only the main ones.','Die Gründe sind nach Gewicht geordnet. Es sind nicht alle berücksichtigten Faktoren, nur die wichtigsten.')}</footer>`}
+function come(){const C=[
+ `<p>Ogni settimana escono decine di titoli su panchine "in bilico" ed esoneri "imminenti", spesso firmati da "insider" che non devono mai rendere conto di quando sbagliano.</p>
  <p>Il Termometro è un progetto indipendente: non lavora per club, procuratori o agenzie di scommesse. Incrocia fattori tarati sugli esoneri delle stagioni precedenti e ne ricava una stima ragionata di quanto è probabile che un allenatore lasci la panchina prima della prossima partita, entro Natale, entro Pasqua o entro fine stagione. Copre Serie A, Serie B, Premier League e Bundesliga.</p>
  <h3>Come funziona</h3>
  <ul>
@@ -303,82 +362,123 @@ function come(){return `${barra(false)}<section class="pag chi"><h2>Il Termometr
   <li><b>Il giorno della partita.</b> Al posto del numero compare "In campo oggi": prima del fischio d'inizio la probabilità che lasci è quasi nulla.</li>
   <li><b>Allenatore appena nominato.</b> La stima parte dopo la sua prima partita.</li>
  </ul>
- <p style="font-size:13px;color:var(--mut)">Non è un consiglio di scommessa. Il sito non usa cookie.</p></section>
- <footer>Per informazioni, curiosità, segnalazioni o richieste: <a href="mailto:info@termometropanchine.it">info@termometropanchine.it</a></footer>`}
+ <p style="font-size:13px;color:var(--mut)">Non è un consiglio di scommessa. Il sito non usa cookie.</p>`,
+ `<p>Every week brings dozens of headlines about managers "under pressure" and "imminent" sackings, often from "insiders" who never have to answer for it when they get it wrong.</p>
+ <p>The Termometro is an independent project: it does not work for clubs, agents or betting companies. It combines factors calibrated on the sackings of previous seasons into a reasoned estimate of how likely a manager is to leave his job before the next match, by Christmas, by Easter or by the end of the season. It covers Serie A, Serie B, the Premier League and the Bundesliga.</p>
+ <h3>How it works</h3>
+ <ul>
+  <li><b>Up to five horizons.</b> With ⚽ 🎃 🎄 🐣 🏁 you choose how far ahead to look: the next match, Halloween, Christmas, Easter or the end of the season. A date that has passed disappears and comes back next season. For the more distant dates we simulate the rest of the league thousands of times (matches, results, table) and count in how many of those simulations the manager loses his job.</li>
+  <li><b>A number, with a margin.</b> The list shows the estimate. The manager's page also shows a range: the estimate recalculated several times on slightly different versions of past seasons. A wide range means the situation is unusual and the estimate less certain than usual.</li>
+  <li><b>Reasons.</b> From the ☰ menu you can see, for each manager, the two or three main reasons behind his estimate.</li>
+  <li><b>Colour and arrows.</b> The colour goes from cold to red-hot. ▲ and ▼ show the change compared with 24 hours earlier (next match only).</li>
+  <li><b>The manager's page.</b> Tap a manager to open his page: date and opponent of the next match and, under "Timeline", every match and news item with the probability right after it.</li>
+  <li><b>The trend.</b> "Show trend" shows how the probability has changed over time.</li>
+  <li><b>Time.</b> With no news, the probability falls as the days go by: most sackings come in the days right after a match.</li>
+  <li><b>Match day.</b> Instead of the number you see "Playing today": before kick-off the chance of leaving is almost zero.</li>
+  <li><b>Newly appointed manager.</b> The estimate starts after his first match.</li>
+ </ul>
+ <p style="font-size:13px;color:var(--mut)">This is not betting advice. The site uses no cookies.</p>`,
+ `<p>Jede Woche erscheinen Dutzende Schlagzeilen über Trainer, die "auf der Kippe" stehen, und "unmittelbar bevorstehende" Entlassungen, oft von "Insidern", die sich nie rechtfertigen müssen, wenn sie danebenliegen.</p>
+ <p>Das Termometro ist ein unabhängiges Projekt: Es arbeitet weder für Vereine noch für Berater oder Wettanbieter. Es kombiniert Faktoren, die an den Entlassungen früherer Saisons geeicht sind, zu einer begründeten Schätzung, wie wahrscheinlich ein Trainer seinen Posten verliert: vor dem nächsten Spiel, bis Weihnachten, bis Ostern oder bis zum Saisonende. Es deckt Serie A, Serie B, Premier League und Bundesliga ab.</p>
+ <h3>So funktioniert es</h3>
+ <ul>
+  <li><b>Bis zu fünf Zeiträume.</b> Mit ⚽ 🎃 🎄 🐣 🏁 wählst du, wie weit du vorausschaust: nächstes Spiel, Halloween, Weihnachten, Ostern oder Saisonende. Ein vergangenes Datum verschwindet und kommt in der nächsten Saison wieder. Für die ferneren Daten simulieren wir den Rest der Saison tausende Male (Spiele, Ergebnisse, Tabelle) und zählen, in wie vielen Simulationen der Trainer seinen Posten verliert.</li>
+  <li><b>Eine Zahl, mit Spielraum.</b> In der Liste steht die Schätzung. Auf der Seite des Trainers gibt es auch eine Spanne: die Schätzung, mehrfach neu berechnet auf leicht veränderten Versionen der vergangenen Jahre. Eine breite Spanne bedeutet, dass die Lage ungewöhnlich und die Schätzung unsicherer ist als sonst.</li>
+  <li><b>Gründe.</b> Im Menü ☰ findest du für jeden Trainer die zwei oder drei wichtigsten Gründe für seine Schätzung.</li>
+  <li><b>Farbe und Pfeile.</b> Die Farbe reicht von kalt bis glühend heiß. ▲ und ▼ zeigen die Veränderung gegenüber 24 Stunden vorher (nur für das nächste Spiel).</li>
+  <li><b>Die Trainerseite.</b> Ein Tipp auf einen Trainer öffnet seine Seite: Datum und Gegner des nächsten Spiels und unter "Verlauf" jedes Spiel und jede Nachricht mit der Wahrscheinlichkeit direkt danach.</li>
+  <li><b>Die Entwicklung.</b> Mit "Entwicklung zeigen" siehst du, wie sich die Wahrscheinlichkeit verändert hat.</li>
+  <li><b>Die Zeit.</b> Ohne Neuigkeiten sinkt die Wahrscheinlichkeit von Tag zu Tag: Die meisten Entlassungen kommen in den Tagen direkt nach einem Spiel.</li>
+  <li><b>Der Spieltag.</b> Statt der Zahl steht "Spielt heute": Vor dem Anpfiff ist die Wahrscheinlichkeit einer Trennung fast null.</li>
+  <li><b>Neu ernannter Trainer.</b> Die Schätzung beginnt nach seinem ersten Spiel.</li>
+ </ul>
+ <p style="font-size:13px;color:var(--mut)">Keine Wettempfehlung. Die Seite verwendet keine Cookies.</p>`][IX];
+ return `${barra(false)}<section class="pag chi"><h2>${T('Il Termometro','About the Termometro','Über das Termometro')}</h2>
+ ${C}</section>
+ <footer>${T('Per informazioni, curiosità, segnalazioni o richieste','For information, questions, tips or requests','Für Infos, Fragen, Hinweise oder Anfragen')}: <a href="mailto:info@termometropanchine.it">info@termometropanchine.it</a></footer>`}
 function lista(){
   const A=D.allenatori, hot=A.filter(a=>!a.ufficiale&&!a.debutto_atteso&&V(a)>=0).slice().sort((x,y)=>V(y)-V(x)).slice(0,3);
   const srt=st.m==='p'?st.sort:'p';
   const rows=A.filter(a=>a.campionato===st.lega).slice().sort((x,y)=>srt==='p'?(y.ufficiale-x.ufficiale)||(V(y)-V(x)):((DV(y)||0)-(DV(x)||0)));
   const ag=new Date(D.aggiornato);
-  return `<div class="banda"><header>${st.m==='n'?luci():''}<div class="brand">${menuBtn()}<svg width="22" height="40" viewBox="0 0 22 40" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF4D4D"/><stop offset=".5" stop-color="#FFC94A"/><stop offset="1" stop-color="#4FC3F7"/></linearGradient></defs><rect x="7" y="2" width="8" height="26" rx="4" fill="none" stroke="#C9D1E3" stroke-width="1.5"/><rect x="9.5" y="9" width="3" height="20" rx="1.5" fill="url(#tg)"/><circle cx="11" cy="32" r="6" fill="#FF4D4D" stroke="#C9D1E3" stroke-width="1.5"/></svg><h1>Termometro Panchine</h1></div><p class="sub">Probabilità che l'allenatore lasci la panchina ${ENTRO[st.m]}</p>
-  <p class="agg">Numeri aggiornati a ${ag.toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long',timeZone:'Europe/Rome'})}, ore ${ag.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Rome'})}.</p></header>
+  return `<div class="banda"><header>${st.m==='n'?luci():''}${bandiere()}<div class="brand">${menuBtn()}<svg width="22" height="40" viewBox="0 0 22 40" aria-hidden="true"><defs><linearGradient id="tg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FF4D4D"/><stop offset=".5" stop-color="#FFC94A"/><stop offset="1" stop-color="#4FC3F7"/></linearGradient></defs><rect x="7" y="2" width="8" height="26" rx="4" fill="none" stroke="#C9D1E3" stroke-width="1.5"/><rect x="9.5" y="9" width="3" height="20" rx="1.5" fill="url(#tg)"/><circle cx="11" cy="32" r="6" fill="#FF4D4D" stroke="#C9D1E3" stroke-width="1.5"/></svg><h1>Termometro Panchine</h1></div><p class="sub">${T(`Probabilità che l'allenatore lasci la panchina ${ENTRO[st.m]}`,`Probability that the manager leaves his job ${ENTRO[st.m]}`,`Wahrscheinlichkeit, dass der Trainer seinen Posten ${ENTRO[st.m]} verliert`)}</p>
+  <p class="agg">${T('Numeri aggiornati a','Updated','Stand:')} ${ag.toLocaleDateString(LOC,{weekday:'long',day:'numeric',month:'long',timeZone:'Europe/Rome'})}, ${T('ore','at','um')} ${ag.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Rome'})}${T('','',' Uhr')}${T('',' (Italian time)',' (italienische Zeit)')}.</p></header>
   ${metrica()}
-  <section class="sec"><h2 class="lab fire">🔥 Panchine più calde</h2><div class="hot">${hot.map(a=>`<a class="card" style="--h:${heat(a)}" href="${linkSq(a.squadra)}">
+  <section class="sec"><h2 class="lab fire">🔥 ${T('Panchine più calde','Hottest seats','Heißeste Trainerstühle')}</h2><div class="hot">${hot.map(a=>`<a class="card" style="--h:${heat(a)}" href="${linkSq(a.squadra)}">
    <div style="display:flex;align-items:center;gap:6px">${badge(a.squadra)}<span style="font-size:12px;color:var(--mut)">${esc(a.campionato)}</span></div>
-   <span class="nm">${esc(a.allenatore)}</span><span class="pp">${pshow(a)}</span>${chg(DV(a),a)}</a>`).join('')}</div><div class="legenda"><span>fredda</span><i></i><span>rovente</span></div></section>
-  <nav class="sec" aria-label="Filtri"><div class="seg">${LEGHE.map(([l,t])=>`<button aria-pressed="${st.lega===l}" data-lega="${l}">${t}</button>`).join('')}</div>
-  <div class="sortr" ${st.m==='p'?'':'style="display:none"'}><span style="font-size:12px;color:var(--mut)">Ordina per</span><div><button class="pill" aria-pressed="${st.sort==='p'}" data-sort="p">Rischio</button><button class="pill" aria-pressed="${st.sort==='v'}" data-sort="v">Variazione</button></div></div></nav></div>
-  <div class="cols"><span>Allenatore</span><span>Probabilità</span></div>
+   <span class="nm">${esc(a.allenatore)}</span><span class="pp">${pshow(a)}</span>${chg(DV(a),a)}</a>`).join('')}</div><div class="legenda"><span>${T('fredda','cold','kalt')}</span><i></i><span>${T('rovente','red-hot','glühend')}</span></div></section>
+  <nav class="sec" aria-label="${T('Filtri','Filters','Filter')}"><div class="seg">${LEGHE.map(([l,t])=>`<button aria-pressed="${st.lega===l}" data-lega="${l}">${t}</button>`).join('')}</div>
+  <div class="sortr" ${st.m==='p'?'':'style="display:none"'}><span style="font-size:12px;color:var(--mut)">${T('Ordina per','Sort by','Sortieren nach')}</span><div><button class="pill" aria-pressed="${st.sort==='p'}" data-sort="p">${T('Rischio','Risk','Risiko')}</button><button class="pill" aria-pressed="${st.sort==='v'}" data-sort="v">${T('Variazione','Change','Veränderung')}</button></div></div></nav></div>
+  <div class="cols"><span>${T('Allenatore','Manager','Trainer')}</span><span>${T('Probabilità','Probability','Wahrscheinlichkeit')}</span></div>
   <ol>${rows.map(a=>`<li><a class="row" style="--h:${heat(a)}" href="${linkSq(a.squadra)}">${badge(a.squadra)}<div class="who"><span class="nm">${esc(a.allenatore)}${a.interim?'<span class="tag">INTERIM</span>':''}</span><span class="tm">${esc(nm(a.squadra))}</span>${term(a)}</div>
    <div class="nums"><span class="pp">${pshow(a)}</span>${chg(DV(a),a)}</div></a></li>`).join('')}</ol>
-  <footer>Il Termometro non ha talpe negli spogliatoi né la sfera di cristallo. Incrocia fattori tarati sugli esoneri delle stagioni precedenti e ne ricava una stima ragionata di quanto è probabile che un allenatore lasci la panchina ${ENTRO[st.m]}. Non è un consiglio di scommessa. ${st.m==='p'?'▲ rischio in aumento · ▼ in calo, rispetto a 24 ore prima.':'Più la data è lontana, più la stima è larga: nella scheda di ogni allenatore c\'è l\'intervallo.'}</footer>`;
+  <footer>${T(`Il Termometro non ha talpe negli spogliatoi né la sfera di cristallo. Incrocia fattori tarati sugli esoneri delle stagioni precedenti e ne ricava una stima ragionata di quanto è probabile che un allenatore lasci la panchina ${ENTRO[st.m]}. Non è un consiglio di scommessa.`,
+   `The Termometro has no moles in the dressing room and no crystal ball. It combines factors calibrated on the sackings of previous seasons into a reasoned estimate of how likely a manager is to leave his job ${ENTRO[st.m]}. This is not betting advice.`,
+   `Das Termometro hat weder Maulwürfe in der Kabine noch eine Glaskugel. Es kombiniert Faktoren, die an den Entlassungen früherer Saisons geeicht sind, zu einer begründeten Schätzung, wie wahrscheinlich ein Trainer seinen Posten ${ENTRO[st.m]} verliert. Keine Wettempfehlung.`)} ${st.m==='p'?T('▲ rischio in aumento · ▼ in calo, rispetto a 24 ore prima.','▲ risk rising · ▼ falling, compared with 24 hours earlier.','▲ Risiko steigt · ▼ sinkt, verglichen mit 24 Stunden vorher.'):T('Più la data è lontana, più la stima è larga: nella scheda di ogni allenatore c\'è l\'intervallo.','The further away the date, the wider the estimate: each manager\'s page shows the range.','Je weiter das Datum entfernt ist, desto breiter die Schätzung: Auf der Seite jedes Trainers steht die Spanne.')}</footer>`;
 }
 function grafico(a){
-  let s=a.serie; if(!s||s.length<2)return '<p class="sub">Andamento disponibile dopo qualche aggiornamento.</p>';
-  const W=320,H=150,k=1; s=s.filter(x=>x[k]!=null); if(s.length<2)return '<p class="sub">Andamento disponibile dopo qualche aggiornamento.</p>'; const t0=Date.parse(s[0][0]),t1=Date.parse(s[s.length-1][0])||t0+1,mx=Math.max(5,...s.map(x=>x[k]))*1.1;
+  let s=a.serie; if(!s||s.length<2)return `<p class="sub">${T('Andamento disponibile dopo qualche aggiornamento.','Trend available after a few updates.','Entwicklung nach einigen Aktualisierungen verfügbar.')}</p>`;
+  const W=320,H=150,k=1; s=s.filter(x=>x[k]!=null); if(s.length<2)return `<p class="sub">${T('Andamento disponibile dopo qualche aggiornamento.','Trend available after a few updates.','Entwicklung nach einigen Aktualisierungen verfügbar.')}</p>`; const t0=Date.parse(s[0][0]),t1=Date.parse(s[s.length-1][0])||t0+1,mx=Math.max(5,...s.map(x=>x[k]))*1.1;
   const X=t=>8+(W-16)*(Date.parse(t)-t0)/Math.max(1,t1-t0),Y=v=>H-10-(H-20)*v/mx;
   const pts=s.map(x=>X(x[0]).toFixed(1)+','+Y(x[k]).toFixed(1)).join(' ');
-  const d=t=>new Date(t).toLocaleDateString('it-IT',{day:'2-digit',month:'2-digit'});
-  return `<svg width="100%" viewBox="0 0 ${W} ${H}" role="img" aria-label="Andamento della probabilità"><line x1="0" y1="${H-10}" x2="${W}" y2="${H-10}" stroke="#28324D"/>
+  const d=t=>new Date(t).toLocaleDateString(LOC,{day:'2-digit',month:'2-digit'});
+  return `<svg width="100%" viewBox="0 0 ${W} ${H}" role="img" aria-label="${T('Andamento della probabilità','Probability trend','Entwicklung der Wahrscheinlichkeit')}"><line x1="0" y1="${H-10}" x2="${W}" y2="${H-10}" stroke="#28324D"/>
    <line x1="0" y1="${Y(mx/2)}" x2="${W}" y2="${Y(mx/2)}" stroke="#1E242D" stroke-dasharray="3 4"/><defs><linearGradient id="lg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#4FC3F7"/><stop offset=".5" stop-color="#FFC94A"/><stop offset="1" stop-color="#FF4D4D"/></linearGradient><linearGradient id="la" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF8A3D" stop-opacity=".35"/><stop offset="1" stop-color="#FF8A3D" stop-opacity="0"/></linearGradient></defs>
    <polygon points="${X(s[0][0]).toFixed(1)},${H-10} ${pts} ${X(s[s.length-1][0]).toFixed(1)},${H-10}" fill="url(#la)"/><polyline points="${pts}" fill="none" stroke="url(#lg)" stroke-width="2.5" stroke-linejoin="round"/></svg>
-   <div class="ax"><span>${d(s[0][0])}</span><span>max scala ${pct(mx)}</span><span>${d(s[s.length-1][0])}</span></div>`;
+   <div class="ax"><span>${d(s[0][0])}</span><span>${T('max scala','scale max','Skala max.')} ${pct(mx)}</span><span>${d(s[s.length-1][0])}</span></div>`;
 }
 function quandoPart(sq,q,avv,casa){const d=new Date(q.replace(' ','T'));
-  return d.toLocaleDateString('it-IT',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+d.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'})+(avv?', '+(casa?nm(sq)+'–'+nm(avv):nm(avv)+'–'+nm(sq)):'')}
+  return d.toLocaleDateString(LOC,{weekday:'short',day:'2-digit',month:'2-digit'})+', '+d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'})+(avv?', '+(casa?nm(sq)+'–'+nm(avv):nm(avv)+'–'+nm(sq)):'')}
 function extraCoppa(a){if(a.ufficiale||a.debutto_atteso)return '';let x='';
-  if(a.campionato_p!=null)x+=`<br>Entro la prossima di campionato${a.campionato_prossima?' ('+esc(quandoPart(a.squadra,a.campionato_prossima,a.campionato_avversario,a.campionato_casa))+')':''}: ${pct(a.campionato_p)}`;
+  if(a.campionato_p!=null)x+=`<br>${T('Entro la prossima di campionato','By the next league match','Bis zum nächsten Ligaspiel')}${a.campionato_prossima?' ('+esc(quandoPart(a.squadra,a.campionato_prossima,a.campionato_avversario,a.campionato_casa))+')':''}: ${pct(a.campionato_p)}`;
   return x}
 function finestra(a){
-  if(!a.prossima)return 'Probabilità che lasci la panchina prima della prossima partita.';
+  const prima=T('Probabilità che lasci la panchina prima della prossima partita','Probability that he leaves his job before the next match','Wahrscheinlichkeit, dass er seinen Posten vor dem nächsten Spiel verliert');
+  if(!a.prossima)return prima+'.';
   const d=new Date(a.prossima.replace(' ','T'));
-  const quando=d.toLocaleDateString('it-IT',{weekday:'short',day:'2-digit',month:'2-digit'})+', '+d.toLocaleTimeString('it-IT',{hour:'2-digit',minute:'2-digit'});
+  const quando=d.toLocaleDateString(LOC,{weekday:'short',day:'2-digit',month:'2-digit'})+', '+d.toLocaleTimeString(LOC,{hour:'2-digit',minute:'2-digit'});
   const part=a.prossima_avversario?', '+(a.prossima_casa?nm(a.squadra)+'–'+nm(a.prossima_avversario):nm(a.prossima_avversario)+'–'+nm(a.squadra)):'';
-  if(a.prossima_competizione)return `Probabilità che lasci la panchina prima della prossima partita, in ${esc(a.prossima_competizione)}: ${quando}${esc(part)}.`;
-  return `Probabilità che lasci la panchina prima della prossima partita: ${quando}${esc(part)}.`;
+  if(a.prossima_competizione)return `${prima}, ${T('in','in','in')} ${esc(a.prossima_competizione)}: ${quando}${esc(part)}.`;
+  return `${prima}: ${quando}${esc(part)}.`;
 }
 function incertezza(a){const k=OR[st.m],o=a.orizzonti||{},I=o[k+'_int'];if(!I||o[k]==null)return '';
   const lg=v=>{const p=Math.min(99.5,Math.max(0.5,v))/100;return Math.log(p/(1-p))}, w=x=>lg(x[1])-lg(x[0]),   // ampiezza su scala logit: confrontabile tra rischi alti e bassi
    L=D.allenatori.map(x=>(x.orizzonti||{})[k+'_int']).filter(Boolean).map(w).sort((x,y)=>x-y), med=L[Math.floor(L.length/2)], r=med>0?w(I)/med:1;
   const lo=Math.min(I[0],o[k]), hi=Math.max(I[1],o[k]);   // la stima si aggiorna più spesso dell'intervallo: l'intervallo mostrato la contiene sempre
-  const [tit,txt]=r>1.35?['Stima più incerta del solito','L\'intervallo è più ampio di quello degli altri allenatori. Succede quando la situazione della squadra è poco comune nelle stagioni passate (per esempio una crisi molto marcata, un allenatore arrivato da poco, una classifica molto lontana dalle attese): i casi simili su cui basarsi sono pochi, e il numero può spostarsi di più.']
-   :r<0.75?['Stima più solida del solito','L\'intervallo è più stretto di quello degli altri allenatori: situazioni come questa sono frequenti nelle stagioni passate, quindi i casi simili su cui basarsi sono tanti.']
-   :['Incertezza nella media','L\'intervallo è simile a quello degli altri allenatori: è l\'incertezza normale per una stima a questa distanza di tempo.'];
-  return `<section class="sec inc"><h3 class="lab">Quanto è sicura questa stima</h3><p class="it"><b>${tit}.</b> ${pint(lo)===pint(hi)?`Intorno al ${pint(o[k])}.`:`Tra il ${pint(lo)} e il ${pint(hi)}, con stima centrale ${pint(o[k])}.`}</p><p>${txt}</p>
-   <p class="nb">L'intervallo misura quanto il modello è sicuro oggi. Partite e notizie dei prossimi giorni sposteranno il numero: si aggiorna dopo ogni partita.</p></section>`}
+  const [tit,txt]=r>1.35?[T('Stima più incerta del solito','Less certain than usual','Unsicherer als sonst'),T('L\'intervallo è più ampio di quello degli altri allenatori. Succede quando la situazione della squadra è poco comune nelle stagioni passate (per esempio una crisi molto marcata, un allenatore arrivato da poco, una classifica molto lontana dalle attese): i casi simili su cui basarsi sono pochi, e il numero può spostarsi di più.',
+     'The range is wider than for the other managers. This happens when the team\'s situation is rare in past seasons (for example a very deep crisis, a recently appointed manager, a table position far from expectations): there are few similar cases to go on, and the number can move more.',
+     'Die Spanne ist breiter als bei den anderen Trainern. Das passiert, wenn die Lage des Vereins in früheren Saisons selten war (zum Beispiel eine sehr tiefe Krise, ein gerade erst gekommener Trainer, ein Tabellenplatz weit weg von den Erwartungen): Es gibt nur wenige ähnliche Fälle, und die Zahl kann sich stärker bewegen.')]
+   :r<0.75?[T('Stima più solida del solito','More solid than usual','Solider als sonst'),T('L\'intervallo è più stretto di quello degli altri allenatori: situazioni come questa sono frequenti nelle stagioni passate, quindi i casi simili su cui basarsi sono tanti.',
+     'The range is narrower than for the other managers: situations like this are common in past seasons, so there are many similar cases to go on.',
+     'Die Spanne ist schmaler als bei den anderen Trainern: Solche Situationen gab es in früheren Saisons oft, es gibt also viele ähnliche Fälle.')]
+   :[T('Incertezza nella media','Average uncertainty','Durchschnittliche Unsicherheit'),T('L\'intervallo è simile a quello degli altri allenatori: è l\'incertezza normale per una stima a questa distanza di tempo.',
+     'The range is similar to the other managers\': normal uncertainty for an estimate this far ahead.',
+     'Die Spanne ähnelt der der anderen Trainer: die normale Unsicherheit für eine Schätzung mit diesem zeitlichen Abstand.')];
+  return `<section class="sec inc"><h3 class="lab">${T('Quanto è sicura questa stima','How certain is this estimate','Wie sicher ist diese Schätzung')}</h3><p class="it"><b>${tit}.</b> ${pint(lo)===pint(hi)?T(`Intorno al ${pint(o[k])}.`,`Around ${pint(o[k])}.`,`Etwa ${pint(o[k])}.`):T(`Tra il ${pint(lo)} e il ${pint(hi)}, con stima centrale ${pint(o[k])}.`,`Between ${pint(lo)} and ${pint(hi)}, with a central estimate of ${pint(o[k])}.`,`Zwischen ${pint(lo)} und ${pint(hi)}, zentrale Schätzung ${pint(o[k])}.`)}</p><p>${txt}</p>
+   <p class="nb">${T("L'intervallo misura quanto il modello è sicuro oggi. Partite e notizie dei prossimi giorni sposteranno il numero: si aggiorna dopo ogni partita.","The range measures how certain the model is today. Matches and news in the coming days will move the number: it updates after every match.","Die Spanne zeigt, wie sicher das Modell heute ist. Spiele und Nachrichten der nächsten Tage werden die Zahl verschieben: Sie wird nach jedem Spiel aktualisiert.")}</p></section>`}
 function scheda(a){
   const ev=(a.eventi||[]).map((e,i)=>[e,i]).sort((x,y)=>x[0].data<y[0].data?-1:x[0].data>y[0].data?1:x[1]-y[1]).map(x=>x[0]).reverse();   // Movimenti dal più recente, sempre in ordine di data (Davide 24/11)
-  const o=a.orizzonti||{}, I=k=>{const J=o[k+'_int'];if(!J)return '';const lo=pint(Math.min(J[0],o[k])),hi=pint(Math.max(J[1],o[k]));return lo===hi?'':` (tra il ${lo} e il ${hi})`};
-  const altro=(a.ufficiale||a.debutto_atteso)?'':[['halloween','🎃 Entro Halloween'],['natale','🎄 Entro Natale'],['pasqua','🐣 Entro Pasqua'],['fine','🏁 Entro fine stagione']].filter(([k])=>o[k]!=null&&k!==OR[st.m]).map(([k,t])=>`${t}: <b>${pint(o[k])}</b>${I(k)}`).join('<br>');
+  const o=a.orizzonti||{}, I=k=>{const J=o[k+'_int'];if(!J)return '';const lo=pint(Math.min(J[0],o[k])),hi=pint(Math.max(J[1],o[k]));return lo===hi?'':T(` (tra il ${lo} e il ${hi})`,` (between ${lo} and ${hi})`,` (zwischen ${lo} und ${hi})`)};
+  const altro=(a.ufficiale||a.debutto_atteso)?'':[['halloween','🎃 '+T('Entro Halloween','By Halloween','Bis Halloween')],['natale','🎄 '+T('Entro Natale','By Christmas','Bis Weihnachten')],['pasqua','🐣 '+T('Entro Pasqua','By Easter','Bis Ostern')],['fine','🏁 '+T('Entro fine stagione','By the end of the season','Bis zum Saisonende')]].filter(([k])=>o[k]!=null&&k!==OR[st.m]).map(([k,t])=>`${t}: <b>${pint(o[k])}</b>${I(k)}`).join('<br>');
   return `${barra(true)}
   ${metrica()}
   <section class="det" style="--h:${heat(a)}"><div style="display:flex;align-items:center;gap:8px">${badge(a.squadra,true)}<span style="font-size:13px;color:var(--mut)">${esc(nm(a.squadra))} · ${esc(a.campionato)}</span></div>
    <h2>${esc(a.allenatore)}${a.interim?'<span class="tag">INTERIM</span>':''}</h2>
    <div class="big"><span class="pp">${pshow(a)}</span>${chg(DV(a),a)}</div>
-   <p class="sub">${a.ufficiale?'Comunicato ufficiale del club.':a.debutto_atteso?'Appena nominato: la stima parte dopo la prima partita.':st.m!=='p'?(V(a)<0?'Per questa data la stima non è disponibile.':'Probabilità che lasci la panchina '+ENTRO[st.m]+'.'):oggi(a)?'Partita di oggi: '+esc(quandoPart(a.squadra,a.prossima,a.prossima_avversario,a.prossima_casa).split(', ').slice(1).join(', '))+'. Il giorno della partita, prima del fischio d\'inizio, la probabilità che lasci è quasi nulla.':finestra(a)}${a.ufficiale||a.debutto_atteso||oggi(a)?'':(st.m!=='p'?(V(a)<0?'':' Si aggiorna dopo ogni partita e con le notizie, tenendo conto di tutte le giornate che restano.'):' Senza novità la probabilità scende man mano che passano i giorni.')}${extraCoppa(a)}</p>${altro?`<p class="sub oriz">${altro}</p>`:''}</section>
-  ${st.m!=='p'?incertezza(a):`<section class="box"><label for="g"><input id="g" type="checkbox" ${st.chart?'checked':''}> Mostra andamento</label>${st.chart?grafico(a):''}</section>
-  <div class="legenda" style="margin:12px 16px 0"><span>fredda</span><i></i><span>rovente</span></div>   <!-- legenda dei colori del grafico e dei Movimenti (Davide 24/11/2026) -->
-  ${!ev.length?'':`<section class="sec" style="--h:${heat(a)}"><h3 class="lab">Movimenti</h3><ol class="ev">${ev.map(e=>`<li style="--h:${HEAT.find(([t])=>e.p<t)[1]}"><div class="c"><b>${esc(nmTesto(e.causa))}</b><span>${e.data.split('-').reverse().slice(0,2).join('/')}</span></div><span class="e">${pct(e.p)}</span></li>`).join('')}</ol></section>`}`}
-  <footer>Le notizie sono pesate per affidabilità della fonte. Solo il comunicato ufficiale del club porta la probabilità al 100%.</footer>`;
+   <p class="sub">${a.ufficiale?T('Comunicato ufficiale del club.','Official club statement.','Offizielle Mitteilung des Vereins.'):a.debutto_atteso?T('Appena nominato: la stima parte dopo la prima partita.','Just appointed: the estimate starts after his first match.','Gerade ernannt: Die Schätzung beginnt nach seinem ersten Spiel.'):st.m!=='p'?(V(a)<0?T('Per questa data la stima non è disponibile.','No estimate is available for this date.','Für dieses Datum gibt es keine Schätzung.'):T('Probabilità che lasci la panchina','Probability that he leaves his job','Wahrscheinlichkeit, dass er seinen Posten')+' '+ENTRO[st.m]+T('.','.',' verliert.')):oggi(a)?T('Partita di oggi','Today\'s match','Heutiges Spiel')+': '+esc(quandoPart(a.squadra,a.prossima,a.prossima_avversario,a.prossima_casa).split(', ').slice(1).join(', '))+'. '+T('Il giorno della partita, prima del fischio d\'inizio, la probabilità che lasci è quasi nulla.','On match day, before kick-off, the chance of him leaving is almost zero.','Am Spieltag ist die Wahrscheinlichkeit einer Trennung vor dem Anpfiff fast null.'):finestra(a)}${a.ufficiale||a.debutto_atteso||oggi(a)?'':(st.m!=='p'?(V(a)<0?'':' '+T('Si aggiorna dopo ogni partita e con le notizie, tenendo conto di tutte le giornate che restano.','It updates after every match and with the news, taking all remaining matchdays into account.','Sie wird nach jedem Spiel und mit den Nachrichten aktualisiert und berücksichtigt alle verbleibenden Spieltage.')):' '+T('Senza novità la probabilità scende man mano che passano i giorni.','With no news, the probability falls as the days go by.','Ohne Neuigkeiten sinkt die Wahrscheinlichkeit von Tag zu Tag.'))}${extraCoppa(a)}</p>${altro?`<p class="sub oriz">${altro}</p>`:''}</section>
+  ${st.m!=='p'?incertezza(a):`<section class="box"><label for="g"><input id="g" type="checkbox" ${st.chart?'checked':''}> ${T('Mostra andamento','Show trend','Entwicklung zeigen')}</label>${st.chart?grafico(a):''}</section>
+  <div class="legenda" style="margin:12px 16px 0"><span>${T('fredda','cold','kalt')}</span><i></i><span>${T('rovente','red-hot','glühend')}</span></div>   <!-- legenda dei colori del grafico e dei Movimenti (Davide 24/11/2026) -->
+  ${!ev.length?'':`<section class="sec" style="--h:${heat(a)}"><h3 class="lab">${T('Movimenti','Timeline','Verlauf')}</h3><ol class="ev">${ev.map(e=>`<li style="--h:${HEAT.find(([t])=>e.p<t)[1]}"><div class="c"><b>${esc(trD(nmTesto(e.causa)))}</b><span>${e.data.split('-').reverse().slice(0,2).join('/')}</span></div><span class="e">${pct(e.p)}</span></li>`).join('')}</ol></section>`}`}
+  <footer>${T('Le notizie sono pesate per affidabilità della fonte. Solo il comunicato ufficiale del club porta la probabilità al 100%.','News is weighted by the reliability of its source. Only an official club statement takes the probability to 100%.','Nachrichten werden nach der Zuverlässigkeit der Quelle gewichtet. Nur eine offizielle Mitteilung des Vereins bringt die Wahrscheinlichkeit auf 100 %.')}</footer>`;
 }
 function render(){
   const app=document.getElementById('app'); if(!D)return; if(!attivi().includes(st.m))st.m='p'; if(!LEGHE.some(([l])=>l===st.lega))st.lega='Serie A';
   const h=via();   // indirizzo scritto male: si torna alla lista
   const a0=h?D.allenatori.find(x=>slug(x.squadra)===h):null;   // titolo della scheda del browser come quello della pagina vera della squadra
-  document.title=a0?`${a0.allenatore} (${nm(a0.squadra)}): probabilità di esonero – Termometro Panchine`:'Termometro Panchine – probabilità di addio degli allenatori di calcio';
+  document.title=a0?`${a0.allenatore} (${nm(a0.squadra)}): ${T('probabilità di esonero','sack probability','Entlassungsrisiko')} – Termometro Panchine`:T('Termometro Panchine – probabilità di addio degli allenatori di calcio','Termometro Panchine – how likely football managers are to leave','Termometro Panchine – Wie wahrscheinlich Fußballtrainer gehen müssen');
   const a=h?D.allenatori.find(x=>slug(x.squadra)===h):null;
   document.documentElement.dataset.m=(!h||a)?st.m:'p';   // lo sfondo dell'orizzonte vale per la lista e le schede, non per le altre pagine
-  app.innerHTML=(VECCHI?`<p class="offline" role="status">Connessione assente: numeri ${quando(D.aggiornato)}.</p>`:'')+(h==='cambi'?cambi():h==='come'?come():h==='perche'?perche():a?scheda(a):lista())+drawer(); if(a||h==='cambi'||h==='come'||h==='perche')window.scrollTo(0,0);
+  app.innerHTML=(VECCHI?`<p class="offline" role="status">${T('Connessione assente: numeri','No connection: figures from','Keine Verbindung: Zahlen von')} ${quando(D.aggiornato)}.</p>`:'')+(h==='cambi'?cambi():h==='come'?come():h==='perche'?perche():a?scheda(a):lista())+drawer(); if(a||h==='cambi'||h==='come'||h==='perche')window.scrollTo(0,0);
 }
 document.addEventListener('click',e=>{if(e.target.closest('[data-chiudi]')||e.target.closest('.drawer a')){st.menu=false;render();if(!e.target.closest('.drawer a'))return}
   const b=e.target.closest('button');if(!b)return; if(b.dataset.menu){st.menu=true;render();return}
@@ -386,19 +486,28 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-chiudi]')||e.ta
 document.addEventListener('change',e=>{if(e.target.id==='g'){st.chart=e.target.checked;render()}});
 window.addEventListener('hashchange',render); window.addEventListener('popstate',render);
 // link interni senza # (squadre, pagina principale): si cambia indirizzo senza ricaricare; se il browser non lo permette, si carica la pagina
-document.addEventListener('click',e=>{const l=e.target.closest('a[href]');if(!l||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+document.addEventListener('click',e=>{const l=e.target.closest('a[href]');if(l&&l.dataset.lingua){try{localStorage.setItem('bp_lingua',l.dataset.lingua)}catch(err){}return}
+  if(!l||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
   const u=l.href;if(!u.startsWith(RADICE)||u.includes('#'))return;try{history.pushState(null,'',u);e.preventDefault();render()}catch(err){}});
+(function(){if(IX||!(/(^|\.)termometropanchine\.it$/.test(location.hostname)||window.PROVA_LINGUA))return;
+  let k=null;try{k=localStorage.getItem('bp_lingua')}catch(e){}
+  if(!k&&!/bot|crawl|spider|slurp|google|bing|yandex|baidu|duckduck|facebookexternalhit|preview|lighthouse|headless/i.test(navigator.userAgent)){
+    const n=String((navigator.languages&&navigator.languages[0])||navigator.language||'').toLowerCase();k=n.startsWith('de')?'de':n.startsWith('en')?'en':null}
+  const u=location.href;if((k==='en'||k==='de')&&u.startsWith(SITO))location.replace(SITO+k+'/'+u.slice(SITO.length).replace(/^index\.html/,''))})();
 // dati.json (Davide 24/11): se non arriva si riprova una volta dopo 2 secondi; se manca anche così, gli ultimi numeri visti in questo browser, con l'avviso
 const CACHE='bp_dati'; let VECCHI=false;
 const buoni=j=>!!j&&Array.isArray(j.allenatori);
-function prendi(){return fetch(RADICE+'dati.json?'+Date.now()).then(r=>{if(!r.ok)throw new Error('dati.json '+r.status);return r.json()}).then(j=>{if(!buoni(j))throw new Error('dati incompleti');return j})}
-function quando(t){const d=new Date(t);if(isNaN(d))return "dell'ultima visita";const g=x=>x.toLocaleDateString('sv-SE',{timeZone:'Europe/Rome'}),o={timeZone:'Europe/Rome'};
-  const gg=g(d)===g(new Date())?'di oggi':g(d)===g(new Date(Date.now()-864e5))?'di ieri':Date.now()-d<6*864e5?'di '+d.toLocaleDateString('it-IT',{...o,weekday:'long'}):'del '+d.toLocaleDateString('it-IT',{...o,day:'numeric',month:'long'});
-  return gg+' alle '+d.toLocaleTimeString('it-IT',{...o,hour:'2-digit',minute:'2-digit'})}
+function prendi(){return fetch(SITO+'dati.json?'+Date.now()).then(r=>{if(!r.ok)throw new Error('dati.json '+r.status);return r.json()}).then(j=>{if(!buoni(j))throw new Error('dati incompleti');return j})}
+function quando(t){const d=new Date(t);if(isNaN(d))return T("dell'ultima visita",'your last visit','deinem letzten Besuch');const g=x=>x.toLocaleDateString('sv-SE',{timeZone:'Europe/Rome'}),o={timeZone:'Europe/Rome'};
+  const ora=d.toLocaleTimeString(LOC,{...o,hour:'2-digit',minute:'2-digit'});
+  if(IX===0){const gg=g(d)===g(new Date())?'di oggi':g(d)===g(new Date(Date.now()-864e5))?'di ieri':Date.now()-d<6*864e5?'di '+d.toLocaleDateString('it-IT',{...o,weekday:'long'}):'del '+d.toLocaleDateString('it-IT',{...o,day:'numeric',month:'long'});
+    return gg+' alle '+ora}
+  const gg=g(d)===g(new Date())?T('','today','heute'):g(d)===g(new Date(Date.now()-864e5))?T('','yesterday','gestern'):Date.now()-d<6*864e5?d.toLocaleDateString(LOC,{...o,weekday:'long'}):d.toLocaleDateString(LOC,{...o,day:'numeric',month:'long'});
+  return gg+T('',' at ',' um ')+ora+T('','',' Uhr')}
 prendi().catch(()=>new Promise(f=>setTimeout(f,2000)).then(prendi))
   .then(j=>{D=j;try{localStorage.setItem(CACHE,JSON.stringify(j))}catch(e){}render()})
   .catch(()=>{let j=null;try{j=JSON.parse(localStorage.getItem(CACHE))}catch(e){}
-    if(buoni(j)){D=j;VECCHI=true;render()}else document.getElementById('app').innerHTML='<div class="empty">Dati non disponibili al momento.</div>'});
+    if(buoni(j)){D=j;VECCHI=true;render()}else document.getElementById('app').innerHTML=`<div class="empty">${T('Dati non disponibili al momento.','Data not available at the moment.','Daten im Moment nicht verfügbar.')}</div>`});
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "42052c0d34a048b8b9bc2b96d995be38"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
